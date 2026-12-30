@@ -169,24 +169,32 @@ button{cursor:pointer}:focus-visible{outline:1px solid var(--dot);outline-offset
 </div></div></div></section>
 
 <style>
-.life{position:relative;display:grid;grid-template-columns:repeat(6,1fr);margin-top:64px}
-.life::before,.life i{content:"";position:absolute;top:21px;left:calc(100%/12);height:1px;background:var(--hair2)}.life::before{right:calc(100%/12)}.life i{background:var(--dot);width:0;transition:width .8s var(--ease)}
-.life button{display:flex;flex-direction:column;align-items:center;gap:12px;padding:0 4px;color:var(--soft);transition:color .3s;font-size:17px;letter-spacing:-.015em;line-height:1.3}.life button:hover,.life [aria-selected=true]{color:var(--ink)}
-.life span{position:relative;z-index:1;width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:1px solid var(--hair2);transition:border-color .4s,box-shadow .5s,color .4s}.life .past span{border-color:var(--dot)}.life [aria-selected=true] span{border-color:var(--dot);color:var(--gold);box-shadow:0 0 0 7px var(--glow)}
-.life svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
-#stage{margin-top:44px;border:1px solid var(--hair);border-radius:14px;background:var(--surface);padding:clamp(24px,3.4vw,40px)}
-#stage.swap>*{animation:swap .5s var(--ease)}@keyframes swap{from{opacity:0;transform:translateY(8px)}}
-#stage h3{font-size:clamp(25px,3vw,34px);line-height:1.15}#stage .q{margin:10px 0 0;color:var(--soft);font-size:17px;max-width:60ch}
+.trail{margin-top:56px}
+.life{position:sticky;top:64px;z-index:2;display:grid;grid-template-columns:repeat(6,1fr);margin:0 -24px;padding:16px 24px;background:var(--bg)}
+.life .ln{position:absolute;top:34px;left:calc(24px + (100% - 48px)/12);right:calc(24px + (100% - 48px)/12);height:1px;background:var(--hair2)}.life .ln i{display:block;height:1px;background:var(--dot);transform-origin:0 50%;transform:scaleX(0)}
+.life button{display:flex;flex-direction:column;align-items:center;gap:12px;padding:0 4px;color:var(--soft);transition:color .3s;font-size:17px;letter-spacing:-.015em;line-height:1.3}.life button:hover,.life [aria-current]{color:var(--ink)}
+.life span{position:relative;z-index:1;width:37px;height:37px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:1px solid var(--hair2);transition:border-color .4s,box-shadow .5s,color .4s}.life .past span{border-color:var(--dot)}.life [aria-current] span{border-color:var(--dot);color:var(--gold);box-shadow:0 0 0 6px var(--glow)}
+.life svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.life b{font-weight:inherit}
+#stage{display:grid;gap:16px;margin-top:12px}
+.pane{border:1px solid var(--hair);border-radius:14px;background:var(--surface);padding:clamp(24px,3.4vw,40px);scroll-margin-top:148px}
+.pane h3{margin-top:14px;font-size:clamp(25px,3vw,34px);line-height:1.15}.pane .q{margin:10px 0 0;color:var(--soft);font-size:17px;max-width:60ch}
 .tri{display:grid;gap:28px 40px;margin-top:32px;padding-top:28px;border-top:1px solid var(--hair)}@media(min-width:768px){.tri{grid-template-columns:repeat(3,1fr)}}.tri p{margin:10px 0 0;line-height:1.6}
 .terms{margin-top:56px}
-@media(max-width:767px){.life{grid-template-columns:repeat(3,1fr);gap:26px 0}.life::before,.life i{display:none}.life button{font-size:15px}}
+@media(min-width:768px){.pane{scroll-margin-top:184px}}
+@media(max-width:767px){.life b{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+/* Enough room and motion allowed: hold the section still and let scrolling move through the six stages. */
+@media(min-width:768px) and (min-height:600px) and (prefers-reduced-motion:no-preference){
+.trail{height:500svh;margin-top:0}.hold{position:sticky;top:64px;height:calc(100svh - 64px);display:flex;flex-direction:column;justify-content:center}
+.life{position:relative;top:0;margin:0;padding:0;background:none}.life .ln{top:21px;left:calc(100%/12);right:calc(100%/12)}.life span{width:43px;height:43px}.life svg{width:18px;height:18px}
+#stage{gap:0;margin-top:clamp(24px,4.5vh,44px)}.pane{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .25s,transform .25s,visibility 0s .25s}
+.pane.past{transform:translateY(-14px)}.pane.now{opacity:1;visibility:visible;transform:none;transition:opacity .5s var(--ease) .12s,transform .5s var(--ease) .12s,visibility 0s .12s}}
 </style>
 <section class="sec" id="domain"><div class="mx-auto max-w-5xl px-6 py-28 md:py-36">
 <div class="rv idx mono"><b>03</b>Pharma and biotech domain</div>
 <h2 class="rv mt-6 max-w-3xl">Behind every row of data <em>there is a patient.</em></h2>
-<p class="rv mt-8 max-w-2xl text-[17px] text-soft sm:text-lg">Pharma and biotech is where I have worked so far. It taught me to learn where data comes from, and what it means, before I build on it. Follow a clinical trial from plan to archive.</p>
-<div class="life rv" role="tablist" aria-label="Stages of clinical trial data" id="life"><i></i></div>
-<div id="stage" class="rv" role="tabpanel" tabindex="0"></div>
+<p class="rv mt-8 max-w-2xl text-[17px] text-soft sm:text-lg">Pharma and biotech is where I have worked so far. It taught me to learn where data comes from, and what it means, before I build on it. Scroll to follow a clinical trial from plan to archive.</p>
+<div class="trail" id="trail"><div class="hold"><nav class="life" aria-label="Stages of clinical trial data" id="life"><div class="ln" aria-hidden="true"><i></i></div></nav><div id="stage"></div></div></div>
 <div class="terms"><div class="row rv"><div class="mono text-soft pt-1">Source systems</div><p class="text-lg tracking-tight">I have brought data from clinical trial management (CTMS), quality management (QMS) and document systems into new platforms</p></div>
 <div class="row rv"><div class="mono text-soft pt-1">Standards and care</div><p class="text-lg tracking-tight">CDISC SDTM and ADaM, data lineage, audit trails, governed access, human review of AI output</p></div>
 <div class="row rv !pb-0"><div class="mono text-soft pt-1">Beyond pharma</div><p class="text-lg tracking-tight">I am open to other fields. Learning the domain first, tracing the data and keeping people in control matter wherever a wrong answer has consequences.</p></div></div>
@@ -459,7 +467,7 @@ if(fine&&!calm)$$('.mag').forEach(b=>{b.addEventListener('pointermove',e=>{const
 const track=$('#track'),lis=$$('#steps li');let stage=0;
 const method=()=>{const r=track.getBoundingClientRect(),p=Math.min(1,Math.max(0,(64-r.top)/(r.height-innerHeight+64)));stage=p*4.999;const i=Math.min(4,Math.floor(stage));if(!calm)lis.forEach((l,j)=>{l.classList.toggle('on',j===i);$('button',l).setAttribute('aria-expanded',j===i)})};
 lis.forEach((l,j)=>$('button',l).addEventListener('click',()=>{if(!calm)scrollTo({top:scrollY+track.getBoundingClientRect().top-64+(track.offsetHeight-innerHeight+64)*(j+.45)/5})}));
-let tick=false;const onScroll=()=>{if(!tick){tick=true;requestAnimationFrame(()=>{tick=false;spy();method()})}};addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);spy();method();
+let trail=()=>{};let tick=false;const onScroll=()=>{if(!tick){tick=true;requestAnimationFrame(()=>{tick=false;spy();method();trail()})}};addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);spy();method();
 
 /* ---------- Domain: a clinical trial seen through its data ---------- */
 const LIFE=[
@@ -469,10 +477,15 @@ const LIFE=[
 ['Standardise','<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>','Study data in CDISC SDTM','Can a reviewer read this trial like any other?','Demographics (DM), exposure (EX), adverse events (AE) and lab results (LB)','A shared structure lets reviewers compare studies. The FDA can refuse a new drug application whose study data does not meet its required standards.','I work with SDTM as the starting point for analysis data, and use its rules to keep AI plans in bounds.'],
 ['Analyse','<path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/>','Analysis data in CDISC ADaM','Did the medicine work, and was it safe?','One row per subject (ADSL), adverse event analysis (ADAE) and derived values','Every result has to trace back to its source. One silent filter can remove a whole group of patients from the analysis.','I designed an AI-assisted SDTM to ADaM pipeline with checks, lineage and human approval.'],
 ['Preserve','<rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v11h14V9M10 13h4"/>','Clinical data archive','Can we still find and read this years from now?','Study data, documents, and the metadata that explains them','Records outlive the systems that made them. They must stay complete, findable and protected long after a trial ends.','I designed the ingestion, Unity Catalog structure and data models for a clinical archive.']];
-{const L=$('#life'),S=$('#stage');L.insertAdjacentHTML('beforeend',LIFE.map((s,i)=>`<button role="tab" id="lf${i}" aria-controls="stage"><span><svg viewBox="0 0 24 24" aria-hidden="true">${s[1]}</svg></span>${s[0]}</button>`).join(''));
-const B=$$('button',L),pick=(i,user)=>{const s=LIFE[i];B.forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1;b.classList.toggle('past',j<i)});$('i',L).style.width=`calc(${i} * 100% / 6)`;
-S.setAttribute('aria-labelledby','lf'+i);S.innerHTML=`<h3>${s[2]}</h3><p class="q">${s[3]}</p><div class="tri"><div><div class="mono text-soft">What it holds</div><p>${s[4]}</p></div><div><div class="mono text-soft">Why it matters</div><p>${s[5]}</p></div><div><div class="mono" style="color:var(--gold)">Where I come in</div><p>${s[6]}</p></div></div>`;if(user){S.classList.remove('swap');void S.offsetWidth;S.classList.add('swap')}};
-L.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(B.indexOf(b),1)});L.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;const i=(B.indexOf(document.activeElement)+d+6)%6;pick(i,1);B[i].focus()});pick(1)}
+{const L=$('#life'),S=$('#stage'),R=$('#trail'),line=$('i',L),pin=matchMedia('(min-width:768px) and (min-height:600px) and (prefers-reduced-motion:no-preference)');
+L.insertAdjacentHTML('beforeend',LIFE.map(s=>`<button><span><svg viewBox="0 0 24 24" aria-hidden="true">${s[1]}</svg></span><b>${s[0]}</b></button>`).join(''));
+S.innerHTML=LIFE.map((s,i)=>`<article class="pane"><div class="idx mono"><b>${i+1} of 6</b>${s[0]}</div><h3>${s[2]}</h3><p class="q">${s[3]}</p><div class="tri"><div><div class="mono text-soft">What it holds</div><p>${s[4]}</p></div><div><div class="mono text-soft">Why it matters</div><p>${s[5]}</p></div><div><div class="mono" style="color:var(--gold)">Where I come in</div><p>${s[6]}</p></div></div></article>`).join('');
+const B=$$('button',L),P=$$('.pane',S),room=()=>R.offsetHeight-innerHeight+64;let cur=-1;
+const show=i=>{if(i===cur)return;cur=i;B.forEach((b,j)=>{j===i?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current');b.classList.toggle('past',j<i)});P.forEach((e,j)=>{e.classList.toggle('now',j===i);e.classList.toggle('past',j<i)})};
+trail=()=>{let i,k;if(pin.matches){const s=Math.min(5.999,Math.max(0,(64-R.getBoundingClientRect().top)/room())*6),f=s-(i=Math.floor(s));k=i+Math.max(0,(f-.4)/.6)}
+else{i=0;P.forEach((e,j)=>{if(e.getBoundingClientRect().top<innerHeight*.42)i=j});k=i}
+show(i);line.style.transform=`scaleX(${Math.min(1,k/5)})`};
+B.forEach((b,i)=>b.addEventListener('click',()=>pin.matches?scrollTo({top:scrollY+R.getBoundingClientRect().top-64+room()*(i+.2)/6}):P[i].scrollIntoView()));pin.addEventListener('change',()=>trail());trail()}
 
 /* ---------- WebGL (three.js), loaded after the page is usable ---------- */
 const col=n=>getComputedStyle(root).getPropertyValue(n).trim();
