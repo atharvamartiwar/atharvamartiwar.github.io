@@ -460,6 +460,11 @@ function gl(){
 }
 const lib=document.createElement('script');lib.src='https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js';lib.onload=gl;document.head.append(lib);
 
+/* Deep links: #documind opens that case study, #ask opens search, ?q=... asks a question */
+const deep=()=>{const h=location.hash.slice(1);if(Object.hasOwn(CASES,h))openCase(h);else if(h==='ask')palette()};
+addEventListener('hashchange',deep);for(const d of $$('dialog'))d.addEventListener('close',()=>{const h=location.hash.slice(1);if(h==='ask'||Object.hasOwn(CASES,h))try{history.replaceState(null,'',location.pathname)}catch{}});
+{const q=new URLSearchParams(location.search).get('q');if(q)palette(q.slice(0,120));else deep()}
+
 /* Keep an open view across a republish */
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({q:$('#pal').open?$('#q').value:null,c:$('#drawer').open?current:null}));
 const boot=d=>{if(d?.c)openCase(d.c);else if(d?.q!=null)palette(d.q)};hot?.ready?hot.ready(boot):boot(hot?.data);
