@@ -34,7 +34,7 @@ svg.i{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5;stro
 button{cursor:pointer}:focus-visible{outline:1px solid var(--dot);outline-offset:4px}::selection{background:var(--dot);color:#09090B}
 .js .rv{opacity:0;transform:translateY(12px)}.js .rv.on{opacity:1;transform:none;transition:opacity .9s var(--ease) var(--d,0s),transform .9s var(--ease) var(--d,0s),border-color .5s var(--ease)}
 .pill{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:99px;font-size:15px;font-weight:500;white-space:nowrap;transition:transform .5s var(--ease),background-color .3s,border-color .3s}
-.solid{background:var(--ink);color:var(--bg)}.line{border:1px solid var(--hair2)}.line:hover{border-color:var(--dot)}
+.hero .line{background:var(--glass)}.solid{background:var(--ink);color:var(--bg)}.line{border:1px solid var(--hair2)}.line:hover{border-color:var(--dot)}
 .pulse{width:7px;height:7px;border-radius:50%;background:var(--dot);position:relative;flex:none}.pulse::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--dot);animation:pu 2.8s var(--ease) infinite}@keyframes pu{to{transform:scale(3.4);opacity:0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 </style>
@@ -61,6 +61,8 @@ button{cursor:pointer}:focus-visible{outline:1px solid var(--dot);outline-offset
 <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
 <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></symbol>
 <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7ZM14 2v5h6M16 13H8M16 17H8M10 9H8"/></symbol>
+<symbol id="i-down2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
 <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
 <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
 </svg>
@@ -82,7 +84,7 @@ button{cursor:pointer}:focus-visible{outline:1px solid var(--dot);outline-offset
 <div id="ways" hidden><a href="https://wa.me/919579994675?s=t">Chat on WhatsApp<svg class="i"><use href="#i-out"/></svg></a><a href="https://www.linkedin.com/in/atharva-martiwar-b9065a227/">Message on LinkedIn<svg class="i"><use href="#i-out"/></svg></a><button data-copy hidden>Copy my email<svg class="i"><use href="#i-copy"/></svg></button></div></div>
 <h1 class="rv mt-8" style="--d:.08s">Turning messy client problems into <em>working AI systems.</em></h1>
 <p class="rv mt-8 max-w-xl text-[17px] text-soft sm:text-lg" style="--d:.16s">I’m a forward deployed AI engineer. I learn how a team’s work really gets done, then build the AI and data systems that fit it. So far, that has been in pharma and biotech R&amp;D.</p>
-<div class="rv mt-10 flex flex-wrap gap-3" style="--d:.24s"><a href="#work" class="pill solid mag">Explore selected work</a><button class="pill line mag" data-copy hidden><svg class="i"><use href="#i-copy"/></svg>Copy email</button><a class="pill line mag" href="https://www.linkedin.com/in/atharva-martiwar-b9065a227/" data-alt>Message on LinkedIn</a></div>
+<div class="rv mt-10 flex flex-wrap gap-3" style="--d:.24s"><a href="#work" class="pill solid mag">Explore selected work</a><a class="pill line mag" href="https://drive.google.com/file/d/1Ej6UwjdHe5LMarZuyQctyKbXg_odM_Xu/view?usp=sharing" target="_blank" rel="noopener"><svg class="i"><use href="#i-file"/></svg>View resume</a><a class="pill line mag" href="https://drive.google.com/uc?export=download&amp;id=1Ej6UwjdHe5LMarZuyQctyKbXg_odM_Xu"><svg class="i"><use href="#i-down2"/></svg>Download resume</a></div>
 </div>
 <div class="ends absolute inset-x-0 bottom-0"><div class="mono mx-auto flex max-w-5xl justify-between px-6 py-4 text-soft"><span>Raw client data</span><span>Working system</span></div></div>
 </section>
@@ -382,6 +384,7 @@ const DOCS=[
 ['#education','Certifications','I am a Databricks Certified Generative AI Engineer Associate and a Databricks Certified Associate Developer for Apache Spark.','certificate certification certified genai'],
 ['#education','Competitions','I ranked 62nd of 1,000 teams in the CiSTUP IISc machine learning contest and 2nd in AlgoUniversity’s graph theory contest.','kaggle competition award achievement hackathon algorithm dsa rank win won'],
 ['#education','Badminton','I played badminton at the U-15 nationals.','sport hobby outside interest play fun'],
+['resume','Resume','My resume is one page. Open it to read online, or use the Download resume button at the top of this site.','resume cv curriculum vitae pdf download view'],
 ['#contact','Contact','You can reach me on WhatsApp, on LinkedIn or by email. I am happy to talk.','reach contact message phone whatsapp email linkedin chat call hire connect'],
 ['#stack','Application stack','I build services and interfaces with Python, FastAPI, Flask, TypeScript and React, and ship them with Docker and GitLab CI/CD.','software backend frontend api devops deploy programming code coding skill'],
 ['#stack','AI stack','I work with LLM APIs, MCP, agents, structured outputs, retrieval and evaluation.','llm genai agent tool framework generative ai skill protocol']];
@@ -404,12 +407,12 @@ const light=(s,hit)=>s.split(/([A-Za-z0-9]+)/).map(w=>hit.includes(stem(w.toLowe
 const IDEAS=['How do you work with clients?','What do you know about clinical trials?','What have you built with LLMs?','How do you test a RAG system?','How strong is your maths?','Can you fly a helicopter?'];let cur=0;
 function render(){
   const q=$('#q').value.trim(),o=$('#res');let h;
-  if(!q)h=`<div class="mono">Try asking</div>${IDEAS.map(t=>`<button data-q="${esc(t)}">${t}</button>`).join('')}<div class="mono">Go to</div>${[['work','Work'],['method','Method'],['domain','Clinical R&amp;D domain'],['experience','Experience'],['education','Education'],['stack','Stack'],['contact','Contact']].map(([a,b])=>`<button data-go="#${a}">${b}</button>`).join('')}`;
+  if(!q)h=`<div class="mono">Try asking</div>${IDEAS.map(t=>`<button data-q="${esc(t)}">${t}</button>`).join('')}<div class="mono">Go to</div>${[['work','Work'],['method','Method'],['domain','Clinical R&amp;D domain'],['experience','Experience'],['education','Education'],['stack','Stack'],['contact','Contact']].map(([a,b])=>`<button data-go="#${a}">${b}</button>`).join('')}<button data-go="resume">View resume</button>`;
   else{const r=search(q);h=r.empty?'<p style="padding-top:16px">Keep typing. Name a project, a skill or a place I studied.</p>':r.none?`<blockquote>My record doesn’t answer that.</blockquote><p>Nothing here mentions ${r.miss.map(m=>'“'+esc(m)+'”').join(' or ')}. I would rather say so than guess.</p>`:
   `<blockquote>${light(r.top[0].d[2],r.hit)}</blockquote>${r.miss.length?`<p>Not in my record: ${r.miss.map(esc).join(', ')}.</p>`:''}<div class="mono">Sources</div>${r.top.map(x=>`<button data-go="${x.d[0]}"><span>${esc(x.d[1])}</span><span class="r">words ${x.k}, pattern ${x.v}, score ${x.s.toFixed(4)}</span></button>`).join('')}`}
   o.innerHTML=h;o.scrollTop=0;cur=0;mark()}
 const mark=()=>$$('#res button').forEach((b,i)=>b.classList.toggle('cur',i===cur));
-const go=t=>hide($('#pal'),()=>{if(t[0]==='#')$(t).scrollIntoView();else openCase(t)});
+const go=t=>t==='resume'?$('.hero a[href*="/view"]').click():hide($('#pal'),()=>{if(t[0]==='#')$(t).scrollIntoView();else openCase(t)});
 function palette(q=''){$('#q').value=q;render();show($('#pal'));$('#q').focus()}
 $('#foot').textContent=`Searches ${N} facts in your browser with BM25 and trigram matching, merged by rank fusion. No model writes these answers.`;
 $('#ask').addEventListener('click',()=>palette());$('#q').addEventListener('input',render);$('#pf').addEventListener('submit',e=>{e.preventDefault();$$('#res button')[cur]?.click()});
