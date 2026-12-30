@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Atharva Martiwar, Forward Deployed AI Engineer</title>
+<meta property="og:title" content="Atharva Martiwar, Forward Deployed AI Engineer">
+<meta property="og:description" content="Turning messy client problems into working AI systems, in pharma R&amp;D.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%2309090B'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='40' fill='%23E2C08D'%3Ea%3C/text%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Atharva Martiwar is a forward deployed AI engineer in pharma R&D.">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('am-mode')==='light')document.documentElement.dataset.mode='light'}catch{}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400..500&display=swap">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13/dist/index.global.js"></script>
+<style type="text/tailwindcss">
+@theme inline{--color-bg:var(--bg);--color-surface:var(--surface);--color-ink:var(--ink);--color-soft:var(--soft);--color-mute:var(--mute);--color-gold:var(--gold);--color-hair:var(--hair)}
+</style>
+<style>
+/* Tokens. Light text colours are solved to the same contrast ratios as dark: 19.1, 7.8, 4.1 and 11.5 to 1. */
+:root{color-scheme:dark;--bg:#09090B;--surface:#111113;--ink:#FAFAFA;--soft:#A1A1AA;--mute:#71717A;--gold:#E2C08D;--dot:#E2C08D;--hair:rgba(255,255,255,.08);--hair2:rgba(255,255,255,.24);--glow:rgba(226,192,141,.09);--glass:rgba(9,9,11,.72);--ease:cubic-bezier(.22,1,.36,1)}
+:root[data-mode=light]{color-scheme:light;--bg:#FAFAFA;--surface:#FFFFFF;--ink:#09090B;--soft:#4F4F55;--mute:#797980;--gold:#45331B;--dot:#A9813F;--hair:rgba(9,9,11,.1);--hair2:rgba(9,9,11,.3);--glow:rgba(169,129,63,.1);--glass:rgba(250,250,250,.78)}
+html{scroll-behavior:smooth;scroll-padding-top:64px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Geist,Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;transition:background-color .5s var(--ease),color .5s var(--ease)}
+body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.025;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1.6 -.2'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+[hidden]{display:none!important}
+h1,h2,h3{font-weight:500;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(43px,7.2vw,82px);line-height:.99}h2{font-size:clamp(34px,5vw,58px);line-height:1.04}
+em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.015em;font-size:1.08em}
+p{text-wrap:pretty}strong{font-weight:500;color:var(--ink)}
+.mono{font:400 12px/1.6 "JetBrains Mono",ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;font-variant-numeric:tabular-nums}
+svg.i{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+button{cursor:pointer}:focus-visible{outline:1px solid var(--dot);outline-offset:4px}::selection{background:var(--dot);color:#09090B}
+.js .rv{opacity:0;transform:translateY(12px)}.js .rv.on{opacity:1;transform:none;transition:opacity .9s var(--ease) var(--d,0s),transform .9s var(--ease) var(--d,0s),border-color .5s var(--ease)}
+.pill{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:99px;font-size:15px;font-weight:500;white-space:nowrap;transition:transform .5s var(--ease),background-color .3s,border-color .3s}
+.solid{background:var(--ink);color:var(--bg)}.line{border:1px solid var(--hair2)}.line:hover{border-color:var(--dot)}
+.pulse{width:7px;height:7px;border-radius:50%;background:var(--dot);position:relative;flex:none}.pulse::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--dot);animation:pu 2.8s var(--ease) infinite}@keyframes pu{to{transform:scale(3.4);opacity:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:40;background:var(--glass);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--hair)}
+.top nav a{color:var(--soft);padding:12px 0;position:relative;white-space:nowrap;transition:color .3s}.top nav a:hover,.top nav a.on{color:var(--ink)}
+.top nav a::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:1px;background:var(--dot);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}.top nav a.on::after{transform:none}
+.ic{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:44px;min-width:44px;padding:0 12px;border-radius:99px;color:var(--soft);transition:color .3s}.ic:hover{color:var(--ink)}
+[data-mode=light] .sun,.moon{display:none}[data-mode=light] .moon{display:block}
+</style>
+<header class="top"><div class="mx-auto flex h-16 max-w-5xl items-center gap-2 px-6">
+<a href="#top" class="mr-auto flex items-center gap-3 font-medium tracking-tight"><span class="grid h-8 w-8 place-items-center rounded-full border border-hair text-[17px] leading-none"><em>a</em></span><span class="whitespace-nowrap">Atharva Martiwar</span></a>
+<nav class="mono hidden items-center gap-5 lg:flex" aria-label="Main" id="nav"><a href="#work">01 Work</a><a href="#method">02 Method</a><a href="#experience">03 Experience</a><a href="#education">04 Education</a><a href="#stack">05 Stack</a><a href="#contact">06 Contact</a></nav>
+<button class="ic lg:ml-3" id="ask" aria-label="Search my record and navigate"><svg class="i"><use href="#i-search"/></svg><kbd class="mono hidden sm:inline" id="key">⌘K</kbd></button>
+<button class="ic -mr-3" id="mode" aria-label="Switch to light mode"><svg class="i sun"><use href="#i-sun"/></svg><svg class="i moon"><use href="#i-moon"/></svg></button>
+</div></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><!-- Lucide icons, ISC licence -->
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-out" viewBox="0 0 24 24"><path d="M7 7h10v10M7 17 17 7"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+</svg>
+
+<style>
+.hero{position:relative;overflow:clip;min-height:calc(100svh - 65px);display:flex;flex-direction:column;border-bottom:1px solid var(--hair)}
+#field{position:absolute;left:0;right:0;bottom:53px;width:100%;height:50%;opacity:0;transition:opacity 1.6s var(--ease);-webkit-mask:linear-gradient(transparent,#000 38%);mask:linear-gradient(transparent,#000 38%)}#field.on{opacity:1}
+.talk{position:relative;z-index:5;width:fit-content;max-width:100%}
+#talk{display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:8px 14px 8px 16px;border:1px solid var(--hair2);border-radius:99px;color:var(--soft);text-align:left;transition:color .3s,border-color .3s}#talk:hover,#talk[aria-expanded=true]{color:var(--ink);border-color:var(--dot)}
+#talk svg{transition:transform .4s var(--ease)}#talk[aria-expanded=true] svg{transform:rotate(180deg)}
+#ways{position:absolute;top:calc(100% + 8px);left:0;width:min(300px,calc(100vw - 48px));padding:6px;background:var(--surface);border:1px solid var(--hair2);border-radius:14px;animation:ways .35s var(--ease)}@keyframes ways{from{opacity:0;transform:translateY(-6px)}}
+#ways :is(a,button){display:flex;width:100%;align-items:center;justify-content:space-between;min-height:46px;padding:0 12px;border-radius:9px;text-align:left}#ways :is(a,button):is(:hover,:focus-visible){background:var(--hair)}#ways svg{color:var(--soft)}
+.ends{border-top:1px solid var(--hair)}
+</style>
+<main id="top">
+<section class="hero"><canvas id="field" aria-hidden="true"></canvas>
+<div class="relative mx-auto w-full max-w-5xl px-6 pt-[clamp(40px,6.5vh,96px)] pb-[clamp(190px,23vh,320px)]">
+<div class="rv talk"><button class="mono" id="talk" aria-expanded="false" aria-controls="ways"><span class="pulse"></span><span>Open to conversations<span class="hidden sm:inline">, Pune, India</span></span><svg class="i"><use href="#i-down"/></svg></button>
+<div id="ways" hidden><a href="https://wa.me/919579994675?s=t">Chat on WhatsApp<svg class="i"><use href="#i-out"/></svg></a><a href="https://www.linkedin.com/in/atharva-martiwar-b9065a227/">Message on LinkedIn<svg class="i"><use href="#i-out"/></svg></a><button data-copy hidden>Copy my email<svg class="i"><use href="#i-copy"/></svg></button></div></div>
+<h1 class="rv mt-8" style="--d:.08s">Turning messy client problems into <em>working AI systems.</em></h1>
+<p class="rv mt-8 max-w-xl text-[17px] text-soft sm:text-lg" style="--d:.16s">I’m a forward deployed AI engineer in pharma R&amp;D. I work directly with client teams to learn how the job really gets done, then build the retrieval, agents and data pipelines that fit it.</p>
+<div class="rv mt-10 flex flex-wrap gap-3" style="--d:.24s"><a href="#work" class="pill solid mag">Explore selected work</a><button class="pill line mag" data-copy hidden><svg class="i"><use href="#i-copy"/></svg>Copy email</button><a class="pill line mag" href="https://www.linkedin.com/in/atharva-martiwar-b9065a227/" data-alt>Message on LinkedIn</a></div>
+</div>
+<div class="ends absolute inset-x-0 bottom-0"><div class="mono mx-auto flex max-w-5xl justify-between px-6 py-4 text-soft"><span>Raw client data</span><span>Working system</span></div></div>
+</section>
+
+<style>
+.sec{border-bottom:1px solid var(--hair)}
+.idx{display:flex;gap:16px;color:var(--soft)}.idx b{font-weight:400;color:var(--gold)}
+.card{position:relative;display:flex;flex-direction:column;width:100%;text-align:left;background:var(--surface);border:1px solid var(--hair);border-radius:14px;overflow:hidden;isolation:isolate}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;background:radial-gradient(460px circle at var(--mx,50%) var(--my,0%),var(--glow),transparent 70%);transition:opacity .5s}
+.card.rv:hover{border-color:color-mix(in srgb,var(--dot) 42%,transparent)}.card:hover::before{opacity:1}
+.card .more svg{transition:transform .5s var(--ease)}.card:hover .more svg{transform:translate(3px,-3px)}
+.fig{container-type:inline-size;border-bottom:1px solid var(--hair)}.fig svg{display:block;width:100%;height:auto}
+.fig svg:not(.wide){max-width:500px;margin-inline:auto}.fig .wide{display:none}@container(min-width:700px){.fig .wide{display:block}.fig .slim{display:none}}
+.fig :is(path,rect,circle){vector-effect:non-scaling-stroke}
+.fig .h{fill:none;stroke:var(--hair2)}.fig .s{fill:var(--surface);stroke:var(--hair2)}.fig .g{fill:var(--surface);stroke:var(--dot)}.fig .gl{fill:none;stroke:var(--dot)}.fig .gd{fill:var(--dot)}
+.fig text{font:400 12px "JetBrains Mono",ui-monospace,monospace;fill:var(--soft)}.fig text.k{fill:var(--ink)}
+.fig .fl{fill:none;stroke:var(--dot);stroke-dasharray:3 9;animation:fl 1.6s linear infinite}@keyframes fl{to{stroke-dashoffset:-24}}
+@container(max-width:430px){.fig svg:not(.slim,.mini) text{font-size:15.5px}}
+</style>
+<section class="sec" id="work"><div class="mx-auto max-w-5xl px-6 py-28 md:py-36">
+<div class="rv idx mono"><b>01</b>Selected work</div>
+<h2 class="rv mt-6 max-w-3xl">Three systems, each shaped by <em>a real client constraint.</em></h2>
+<div class="mt-16 grid gap-5 md:grid-cols-2">
+
+<button class="card rv md:col-span-2" data-case="documind"><span class="fig block" aria-hidden="true">
+<svg class="wide" viewBox="0 0 960 316"><path class="h" stroke-dasharray="2 5" d="M104 96V44H856V108"/><text class="k" x="480" y="34" text-anchor="middle">Version resolver decides which file is current</text>
+<g><rect class="s" x="48" y="96" width="80" height="102" rx="3"/><rect class="s" x="60" y="108" width="80" height="102" rx="3"/><rect class="s" x="72" y="120" width="80" height="102" rx="3"/><path class="h" d="M86 144h50M86 158h50M86 172h34"/></g>
+<path class="fl" d="M164 166H222"/><g id="chunks"></g>
+<path class="h" d="M322 160C352 160 344 112 376 112M322 172C352 172 344 220 376 220"/><path class="fl" d="M322 160C352 160 344 112 376 112M322 172C352 172 344 220 376 220"/>
+<rect class="s" x="376" y="88" width="164" height="48" rx="6"/><text class="k" x="458" y="116" text-anchor="middle">FAISS, meaning</text><rect class="s" x="376" y="196" width="164" height="48" rx="6"/><text class="k" x="458" y="224" text-anchor="middle">BM25, exact words</text>
+<path class="h" d="M540 112C572 112 566 150 594 158M540 220C572 220 566 182 594 174"/><path class="fl" d="M540 112C572 112 566 150 594 158M540 220C572 220 566 182 594 174"/>
+<circle class="s" cx="616" cy="166" r="24"/><circle class="h" cx="610" cy="166" r="10"/><circle class="h" cx="622" cy="166" r="10"/>
+<path class="fl" d="M640 166H678"/><path class="gl" d="M690 142h70"/><path class="h" d="M690 154h58M690 166h47M690 178h36M690 190h26"/><path class="fl" d="M772 166H796"/>
+<rect class="g" x="804" y="108" width="104" height="116" rx="6"/><path class="h" d="M820 134h72M820 150h72M820 166h48"/><text x="820" y="206" style="fill:var(--gold)">[1] source</text>
+<text x="48" y="268">130 documents</text><text x="230" y="268">331 chunks</text><text x="458" y="268" text-anchor="middle">Two searches</text><text x="616" y="268" text-anchor="middle">Fuse 30</text><text x="690" y="268">Keep 5</text><text x="804" y="268">Cited answer</text></svg>
+<svg class="slim" viewBox="0 0 360 348"><rect class="s" x="22" y="34" width="50" height="64" rx="3"/><rect class="s" x="30" y="42" width="50" height="64" rx="3"/><rect class="s" x="38" y="50" width="50" height="64" rx="3"/><path class="h" d="M47 66h32M47 76h32M47 86h20"/><text x="22" y="140">130 files</text>
+<path class="fl" d="M96 78H122"/><g id="chunks2"></g><text x="112" y="140">331 chunks</text>
+<path class="h" d="M176 74C192 74 184 52 200 52M176 84C192 84 184 106 200 106"/><rect class="s" x="200" y="34" width="138" height="36" rx="5"/><text class="k" x="269" y="56" text-anchor="middle">FAISS, meaning</text><rect class="s" x="200" y="88" width="138" height="36" rx="5"/><text class="k" x="269" y="110" text-anchor="middle">BM25, words</text>
+<path class="h" d="M338 52C352 52 352 180 306 190M269 124V178"/><path class="fl" d="M338 52C352 52 352 180 306 190M269 124V178"/><circle class="s" cx="282" cy="198" r="24"/><circle class="h" cx="276" cy="198" r="10"/><circle class="h" cx="288" cy="198" r="10"/><text x="282" y="254" text-anchor="middle">Fuse 30</text>
+<path class="fl" d="M258 198H232"/><path class="gl" d="M224 178h-60"/><path class="h" d="M224 188h-50M224 198h-40M224 208h-31M224 218h-22"/><text x="194" y="254" text-anchor="middle">Keep 5</text><path class="fl" d="M152 198H132"/>
+<rect class="g" x="22" y="164" width="104" height="70" rx="5"/><path class="h" d="M36 184h76M36 196h54"/><text x="36" y="220" style="fill:var(--gold)">[1] source</text><text x="22" y="254">Cited answer</text>
+<path class="h" stroke-dasharray="2 5" d="M22 288H338"/><text class="k" x="180" y="316" text-anchor="middle">Version resolver picks the current file</text></svg></span>
+<span class="grid gap-6 p-7 md:grid-cols-[1fr_1.35fr] md:gap-12 md:p-9"><span><span class="idx mono"><b>01</b>2026</span><span class="mt-3 block text-[26px] font-medium leading-tight tracking-[-.03em]">DocuMind, a document agent</span></span>
+<span class="flex flex-col"><span class="text-soft">Teams could not tell which copy of a document was the authoritative one. DocuMind finds it across fragmented repositories and cites its source. It resolved <strong>15 of 15</strong> version chains correctly.</span><span class="mono mt-5 text-soft">Python, RAG, FAISS, BM25, reranking</span><span class="more mt-6 flex items-center gap-2 text-[15px]">Open case study<svg class="i"><use href="#i-out"/></svg></span></span></span></button>
+
+<button class="card rv" data-case="cdisc"><span class="fig block" aria-hidden="true"><svg viewBox="0 0 480 280">
+<path class="h" d="M98 60C142 60 138 88 184 88M98 130C142 130 138 96 184 96M98 200H184M219 114V182M254 92C290 92 290 128 318 136M254 200C290 200 290 156 318 150"/><path class="fl" d="M98 60C142 60 138 88 184 88M98 130C142 130 138 96 184 96M98 200H184M219 114V182M254 92C290 92 290 128 318 136M254 200C290 200 290 156 318 150"/>
+<g><rect class="s" x="34" y="42" width="64" height="36" rx="5"/><rect class="s" x="34" y="112" width="64" height="36" rx="5"/><rect class="s" x="34" y="182" width="64" height="36" rx="5"/><rect class="s" x="184" y="74" width="70" height="40" rx="5"/><rect class="s" x="184" y="182" width="70" height="36" rx="5"/></g>
+<g text-anchor="middle"><text class="k" x="66" y="64">DM</text><text class="k" x="66" y="134">EX</text><text class="k" x="66" y="204">AE</text><text class="k" x="219" y="98">ADSL</text><text class="k" x="219" y="204">ADAE</text><text x="66" y="254">SDTM</text><text x="219" y="254">ADaM</text><text x="366" y="254">Human approval</text></g>
+<circle class="h" cx="366" cy="143" r="48" stroke-dasharray="2 5"/><circle class="g" cx="366" cy="143" r="36"/><path class="gl" d="M351 144l10 10 20-22" stroke-width="1.5"/><path class="fl" d="M416 143H456"/></svg></span>
+<span class="flex grow flex-col p-7"><span class="idx mono"><b>02</b>2026</span><span class="mt-3 block text-2xl font-medium leading-tight tracking-[-.03em]">Agentic CDISC pipeline</span><span class="mt-4 text-soft">Mapping trial data to analysis datasets takes careful manual programming. I designed an agent that plans the work, while tested code executes it. <strong>One human gate</strong> stands before anything moves on.</span><span class="mono mt-5 text-soft">Python, PySpark, LLM orchestration</span><span class="more mt-auto flex items-center gap-2 pt-6 text-[15px]">Open case study<svg class="i"><use href="#i-out"/></svg></span></span></button>
+
+<button class="card rv" style="--d:.08s" data-case="archive"><span class="fig block" aria-hidden="true"><svg viewBox="0 0 480 280"><g id="iso"></g></svg></span>
+<span class="flex grow flex-col p-7"><span class="idx mono"><b>03</b>2026</span><span class="mt-3 block text-2xl font-medium leading-tight tracking-[-.03em]">Clinical data archive</span><span class="mt-4 text-soft">A Fortune 50 company needed one governed home for its archived clinical data. I designed the pipelines, control tables and data models behind it, for an estimated <strong class="whitespace-nowrap">4 to 5 million</strong> files.</span><span class="mono mt-5 text-soft">Data Factory, ADLS Gen2, Azure Databricks</span><span class="more mt-auto flex items-center gap-2 pt-6 text-[15px]">Open case study<svg class="i"><use href="#i-out"/></svg></span></span></button>
+</div></div></section>
+
+<style>
+.track{position:relative;height:460svh}.stick{position:sticky;top:64px;height:calc(100svh - 64px);overflow:hidden;display:flex;align-items:center}
+.stick canvas{display:block;width:100%;height:min(74svh,600px)}
+.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--hair)}.steps li{border-bottom:1px solid var(--hair)}
+.steps button{display:grid;grid-template-columns:44px 1fr;width:100%;text-align:left;align-items:baseline;padding:14px 0;color:var(--soft);transition:color .4s;font-size:20px;letter-spacing:-.02em}.steps button:hover,.steps .on button{color:var(--ink)}.steps .on .mono{color:var(--gold)}
+.steps div{display:grid;grid-template-rows:0fr;transition:grid-template-rows .7s var(--ease),opacity .5s;opacity:0}.steps div>p{overflow:hidden;margin:0 0 0 44px;color:var(--soft)}
+.steps .on div{grid-template-rows:1fr;opacity:1}.steps .on div>p{padding-bottom:20px}
+@media(max-width:767px){.stick canvas{height:27svh}.stick{align-items:flex-start;padding-top:16px}.steps button{padding:9px 0;font-size:18px}.steps div>p{font-size:15px;line-height:1.55}}
+@media(max-width:767px) and (max-height:740px){.stick canvas{height:19svh}.steps button{padding:6px 0;font-size:17px}.steps .on div>p{padding-bottom:10px}}
+.calm .track{height:auto}.calm .stick{position:static;height:auto;padding-block:112px}.calm .steps div{grid-template-rows:1fr;opacity:1}.calm .steps div>p{padding-bottom:20px}.calm #morph{display:none}
+</style>
+<section class="sec" id="method"><div class="track" id="track"><div class="stick"><div class="mx-auto grid w-full max-w-5xl items-center gap-x-12 px-6 md:grid-cols-2">
+<div class="md:order-2"><canvas id="morph" aria-hidden="true"></canvas></div>
+<div><div class="idx mono"><b>02</b>How I work with clients</div>
+<h2 class="mt-2 mb-4 md:mt-5 md:mb-8 !text-[clamp(28px,3.6vw,42px)]">Close to the client, <em>from first question to final check.</em></h2>
+<ol class="steps" id="steps">
+<li class="on"><button><span class="mono">1</span>Learn the work first</button><div><p>The stated problem is rarely the whole problem. I talk to the people who do the work, and learn the goal, the workflow and the data before I suggest any technology.</p></div></li>
+<li><button><span class="mono">2</span>Map what is really there</button><div><p>Every team has a diagram of its data, and then it has the data. I trace each source, gap and workaround, so the design fits how things really are.</p></div></li>
+<li><button><span class="mono">3</span>Put the trade-off on the table</button><div><p>There is always more than one answer, including not building at all. I set out the cost, risk and speed of each, then give a clear recommendation.</p></div></li>
+<li><button><span class="mono">4</span>Prototype, then prove it</button><div><p>A working version in people’s hands beats a month of slides. Then I test it against questions with known answers, because a good demo is not evidence.</p></div></li>
+<li><button><span class="mono">5</span>Keep a person in control</button><div><p>AI should speed up judgement, not replace it. The people who answer for the result can check, question and stop every important step.</p></div></li>
+</ol></div>
+</div></div></div></section>
+
+<style>
+.row{display:grid;gap:8px 48px;padding:36px 0;border-top:1px solid var(--hair)}@media(min-width:768px){.row{grid-template-columns:270px 1fr}}
+.row h3{font-size:22px;line-height:1.25}.row ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px;color:var(--soft);max-width:62ch}
+.row li{display:grid;grid-template-columns:20px 1fr}.row li::before{content:"";width:8px;height:1px;background:var(--dot);margin-top:13px}
+.cred{display:grid;grid-template-columns:1fr auto;gap:2px 24px;padding:14px 0;border-top:1px solid var(--hair)}.cred:first-child{border:0;padding-top:0}.cred span:nth-child(3){color:var(--soft);grid-column:1/-1;font-size:15px}
+</style>
+<section class="sec" id="experience"><div class="mx-auto max-w-5xl px-6 py-28 md:py-36">
+<div class="rv idx mono"><b>03</b>Experience</div>
+<h2 class="rv mt-6 mb-16 max-w-3xl">Client delivery since <em>January 2024.</em></h2>
+<div class="row rv"><div><div class="mono text-soft">Jan 2024 – present</div><div class="mt-1">ZS Associates, Pune</div></div><div><h3>Data Engineer, Pharma R&amp;D</h3><ul><li><span>Works directly with pharma clients to turn goals, workflows and data into AI and data systems on AWS, Azure and Databricks.</span></li><li><span>Behind DocuMind, the agentic CDISC pipeline and the clinical archive, all three since May 2026.</span></li></ul></div></div>
+<div class="row rv"><div><div class="mono text-soft">Jun 2024 – Apr 2026</div><div class="mt-1">ZS engagement</div></div><div><h3>ATOMIC, clinical trial optimisation</h3><ul><li><span>Built PySpark and SQL pipelines that publish harmonised trial data for planning features and analytics.</span></li><li><span>Improved Kedro workflow reliability by <strong>75%</strong>.</span></li></ul></div></div>
+<div class="row rv"><div><div class="mono text-soft">Jan – Jun 2024</div><div class="mt-1">ZS engagement</div></div><div><h3>Data science workbench migration</h3><ul><li><span>Moved a pharma client from PostgreSQL and R to Databricks, PySpark and AWS.</span></li><li><span>Cut pipeline run time from <strong>90 to 50 minutes</strong>.</span></li></ul></div></div>
+<div class="row rv"><div><div class="mono text-soft">May – Jul 2023</div><div class="mt-1">Celebal Technologies</div></div><div><h3>Data Science Intern</h3><ul><li><span>Compared 12 regression models for air quality prediction, with XGBoost performing best.</span></li><li><span>Deployed the winning model as a Flask web app.</span></li></ul></div></div>
+</div></section>
+
+<section class="sec" id="education"><div class="mx-auto max-w-5xl px-6 py-28 md:py-36">
+<div class="rv idx mono"><b>04</b>Education</div>
+<h2 class="rv mt-6 max-w-3xl">Grounded in mathematics, <em>built for the long run.</em></h2>
+<p class="rv mt-8 max-w-2xl text-[17px] text-soft sm:text-lg">Mathematics and statistics were always my go-to subjects. They are still how I work with a client: define the problem, measure it, and be honest about what the data can support.</p>
+<div class="mt-16 grid gap-5 lg:grid-cols-3">
+
+<button class="card rv lg:col-span-3" data-case="maths"><span class="fig block" aria-hidden="true"><svg class="wide" viewBox="0 0 960 300"><g id="bell"></g></svg><svg class="slim" viewBox="0 0 360 230"><g id="bell2"></g></svg></span>
+<span class="grid gap-6 p-7 md:grid-cols-[1fr_1.35fr] md:gap-12 md:p-9"><span><span class="idx mono"><b>01</b>JEE Main</span><span class="mt-3 block text-[26px] font-medium leading-tight tracking-[-.03em]">The mathematics came first</span></span>
+<span class="flex flex-col"><span class="text-soft">I reached the <strong>99.1 percentile</strong> in JEE Main, India’s national engineering entrance exam. That grounding still decides how I judge an estimate, a model or a claim.</span><span class="mono mt-5 text-soft">Mathematics, statistics, problem solving</span><span class="more mt-6 flex items-center gap-2 text-[15px]">How it shaped me<svg class="i"><use href="#i-out"/></svg></span></span></span></button>
+
+<button class="card rv" style="--d:0s" data-case="nit"><span class="fig block" aria-hidden="true"><svg class="mini" viewBox="0 0 360 220"><path class="h" d="M24 92H64M96 92H128M208 92H236M316 92H344M330 92V168H80V108"/><path class="fl" d="M24 92H64M96 92H128M208 92H236M316 92H344M330 92V168H80V108"/><circle class="g" cx="80" cy="92" r="16"/><path class="gl" d="M80 85v14M73 92h14"/><rect class="s" x="128" y="70" width="80" height="44" rx="5"/><rect class="s" x="236" y="70" width="80" height="44" rx="5"/><g text-anchor="middle"><text class="k" x="168" y="96">Control</text><text class="k" x="276" y="96">System</text><text x="205" y="190">Feedback</text></g><text x="24" y="52">Goal</text><text x="344" y="52" text-anchor="end">Result</text></svg></span>
+<span class="flex grow flex-col p-7"><span class="idx mono"><b>02</b>NIT Rourkela, 2020–24</span><span class="mt-3 block text-2xl font-medium leading-tight tracking-[-.03em]">Learning to think in systems</span><span class="mt-4 text-soft">Electrical engineering at NIT Rourkela taught me that every system has inputs, limits and <strong>feedback</strong>. I look at a client’s workflow the same way.</span><span class="mono mt-5 text-soft">B.Tech., electronics and electrical</span><span class="more mt-auto flex items-center gap-2 pt-6 text-[15px]">How it shaped me<svg class="i"><use href="#i-out"/></svg></span></span></button>
+<button class="card rv" style="--d:.06s" data-case="austin"><span class="fig block" aria-hidden="true"><svg class="mini" viewBox="0 0 360 220"><g id="net"></g></svg></span>
+<span class="flex grow flex-col p-7"><span class="idx mono"><b>03</b>UT Austin, 2024–25</span><span class="mt-3 block text-2xl font-medium leading-tight tracking-[-.03em]">Where mathematics became models</span><span class="mt-4 text-soft">At UT Austin I went from statistics to neural networks, with an <strong>A+</strong> in applied statistics, supervised learning and the capstone.</span><span class="mono mt-5 text-soft">PGP, AI and machine learning</span><span class="more mt-auto flex items-center gap-2 pt-6 text-[15px]">How it shaped me<svg class="i"><use href="#i-out"/></svg></span></span></button>
+<button class="card rv" style="--d:.12s" data-case="deakin"><span class="fig block" aria-hidden="true"><svg class="mini" viewBox="0 0 360 220"><g id="scatter"></g></svg></span>
+<span class="flex grow flex-col p-7"><span class="idx mono"><b>04</b>Deakin, 2025–26</span><span class="mt-3 block text-2xl font-medium leading-tight tracking-[-.03em]">From models to solutions</span><span class="mt-4 text-soft">My master’s at Deakin joined theory to practice. I earned a <strong>High Distinction</strong> in Mathematics for Artificial Intelligence.</span><span class="mono mt-5 text-soft">Master of Data Science</span><span class="more mt-auto flex items-center gap-2 pt-6 text-[15px]">How it shaped me<svg class="i"><use href="#i-out"/></svg></span></span></button>
+</div>
+<div class="mt-16"><div class="row rv"><div class="mono text-soft pt-1">Certifications</div><p class="text-lg tracking-tight">Databricks Generative AI Engineer Associate, Databricks Associate Developer for Apache Spark, SAFe Practitioner, Advanced Learning Algorithms (DeepLearning.AI and Stanford)</p></div>
+<div class="row rv !pb-0"><div class="mono text-soft pt-1">Competitions</div><p class="text-lg tracking-tight">62nd of 1,000 teams in the CiSTUP IISc machine learning contest, 2nd in AlgoUniversity’s graph theory contest, U-15 nationals in badminton</p></div></div>
+</div></section>
+
+<style>
+.mx{display:grid;border-top:1px solid var(--hair)}.mx>div{padding:28px 0}.mx ul{list-style:none;margin:20px 0 0;padding:0}.mx li{padding:9px 0;font-size:18px;letter-spacing:-.015em;line-height:1.4}.mx>div+div{border-top:1px solid var(--hair)}
+@media(min-width:768px){.mx{grid-template-columns:repeat(3,1fr)}.mx>div{padding:32px 32px 40px}.mx>div:first-child{padding-left:0}.mx>div+div{border-top:0;border-left:1px solid var(--hair)}}
+</style>
+<section class="sec" id="stack"><div class="mx-auto max-w-5xl px-6 py-28 md:py-36">
+<div class="rv idx mono"><b>05</b>Capabilities and stack</div>
+<h2 class="rv mt-6 mb-16 max-w-3xl">Broad enough to <em>own the whole build.</em></h2>
+<div class="mx rv"><div><div class="mono text-soft">Languages</div><ul><li>Python</li><li>SQL</li><li>PySpark</li><li>TypeScript</li><li>FastAPI, Flask</li><li>React</li></ul></div>
+<div><div class="mono text-soft">Systems and AI</div><ul><li>LLM APIs and MCP</li><li>Agents and workflows</li><li>RAG, embeddings, reranking</li><li>FAISS and BM25</li><li>Structured outputs</li><li>Evaluation, human review</li></ul></div>
+<div><div class="mono text-soft">Infrastructure</div><ul><li>AWS and Azure</li><li>Databricks and Spark</li><li>Delta Lake, Unity Catalog</li><li>Airflow, dbt, Kedro</li><li>Docker, GitLab CI/CD</li><li>PostgreSQL</li></ul></div></div>
+<div class="row rv"><div class="mono text-soft pt-1">Client delivery</div><p class="m-0 text-lg tracking-tight">Requirements gathering, rapid prototyping, build-versus-buy reviews, Agile delivery, and fluency in clinical data standards (SDTM, ADaM).</p></div>
+</div></section>
+
+<section id="contact"><div class="mx-auto max-w-5xl px-6 pt-28 md:pt-36">
+<div class="rv idx mono"><b>06</b>Contact</div>
+<h2 class="rv mt-6 !text-[clamp(46px,9vw,108px)] !leading-[.98]">Let’s build something <em>durable.</em></h2>
+<div class="rv mt-12 flex flex-wrap items-center gap-x-4 gap-y-5"><button class="pill solid mag" data-copy hidden><svg class="i"><use href="#i-copy"/></svg>Copy email</button><a class="pill solid mag" data-alt href="https://www.linkedin.com/in/atharva-martiwar-b9065a227/">Message me on LinkedIn</a><a class="pill line mag" href="https://wa.me/919579994675?s=t">Chat on WhatsApp</a><span id="mail" class="text-soft sm:ml-3 [overflow-wrap:anywhere]" hidden></span></div>
+<style>.links a{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-top:1px solid var(--hair);transition:padding .5s var(--ease),border-color .4s}.links a:hover{padding-left:10px;border-color:var(--dot)}.links svg{color:var(--soft)}</style>
+<div class="links rv mt-20 grid gap-x-12 md:grid-cols-2"><a href="https://www.linkedin.com/in/atharva-martiwar-b9065a227/">LinkedIn<svg class="i"><use href="#i-out"/></svg></a><a href="https://github.com/atharvamartiwar">GitHub<svg class="i"><use href="#i-out"/></svg></a><a href="https://www.kaggle.com/atharvamartiwar">Kaggle<svg class="i"><use href="#i-out"/></svg></a><a href="https://leetcode.com/legolas12/">LeetCode<svg class="i"><use href="#i-out"/></svg></a></div>
+</div></section>
+</main>
+<footer class="mt-24 border-t border-hair"><div class="mono mx-auto flex max-w-5xl flex-wrap justify-between gap-x-6 gap-y-1 px-6 py-6 text-soft"><span>© 2026 Atharva Martiwar</span><span id="clock">Pune, IST</span></div></footer>
+
+<style>
+dialog{border:0;padding:0;margin:0;max-width:none;max-height:none;color:var(--ink);background:var(--surface);overscroll-behavior:contain}
+dialog::backdrop{background:rgba(0,0,0,0);transition:background-color .45s var(--ease)}dialog.open::backdrop{background:rgba(0,0,0,.62)}
+#drawer{position:fixed;inset:0 0 0 auto;width:min(660px,100vw);height:100dvh;border-left:1px solid var(--hair);transform:translateX(100%);transition:transform .6s var(--ease);overflow-y:auto}#drawer.open{transform:none}
+#drawer .bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:10px 14px 10px 32px;background:var(--surface);border-bottom:1px solid var(--hair)}
+#drawer .body{padding:32px 32px 56px}#drawer h3{font-size:clamp(30px,5vw,40px);line-height:1.06}#drawer h4{font-weight:500;font-size:18px;letter-spacing:-.02em;margin:44px 0 0;padding-top:20px;border-top:1px solid var(--hair)}
+#drawer p{color:var(--soft);margin:12px 0 0}#drawer .fig{border:1px solid var(--hair);border-radius:12px;margin-top:28px;background:var(--bg);--surface:var(--bg);overflow:hidden}
+#drawer dl{margin:8px 0 0}#drawer dt{font-weight:500;margin-top:18px}#drawer dd{margin:4px 0 0;color:var(--soft)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:20px;margin-top:20px}.nums b{display:block;font-weight:500;font-size:30px;line-height:1.1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}.nums span{color:var(--soft);font-size:15px;line-height:1.45;display:block;margin-top:6px}
+.lab{border:1px solid var(--hair);border-radius:12px;margin-top:20px;overflow:hidden;background:var(--bg)}.lab>div{padding:20px 22px}.lab>div+div{border-top:1px solid var(--hair)}
+.lab pre{margin:10px 0 0;font:13px/1.7 "JetBrains Mono",ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--soft)}.lab pre b{font-weight:400;color:var(--gold)}
+.lab ul{list-style:none;margin:12px 0 18px;padding:0;display:grid;gap:9px;font-size:15px}.lab li{display:grid;grid-template-columns:24px 1fr;line-height:1.45}.lab li svg{margin-top:3px;color:var(--soft)}.lab li.bad svg{color:var(--gold)}
+.lab .pill{min-height:44px;padding:0 18px}.lab .pill[disabled]{opacity:.35;cursor:not-allowed}
+@media(max-width:640px){#drawer{inset:auto 0 0 0;width:100vw;height:92dvh;border-left:0;border-top:1px solid var(--hair);border-radius:20px 20px 0 0;transform:translateY(100%)}#drawer .bar{padding-left:22px}#drawer .body{padding:26px 22px 48px}}
+#pal{position:fixed;inset:max(10vh,16px) auto auto 50%;width:min(640px,calc(100vw - 24px));max-height:78vh;border:1px solid var(--hair2);border-radius:16px;transform:translate(-50%,-12px) scale(.985);opacity:0;transition:transform .35s var(--ease),opacity .25s;overflow:hidden}#pal.open{transform:translate(-50%,0);opacity:1}#pal[open]{display:flex;flex-direction:column}
+#pal form{display:flex;align-items:center;gap:12px;padding:6px 8px 6px 20px;border-bottom:1px solid var(--hair);color:var(--soft)}#pal input{flex:1;min-width:0;background:none;border:0;outline:0;height:50px;font-size:17px;color:var(--ink)}#pal input::placeholder{color:var(--soft);opacity:1}
+#res{overflow-y:auto;padding:10px}#res .mono{color:var(--soft);padding:12px 12px 6px}#res button{display:flex;flex-wrap:wrap;width:100%;justify-content:space-between;gap:2px 16px;text-align:left;align-items:center;min-height:44px;padding:9px 12px;border-radius:9px;line-height:1.4}
+#res .cur{background:var(--hair)}#res .r{color:var(--soft);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+#res blockquote{margin:0;padding:16px 12px 8px;font-size:21px;line-height:1.42;letter-spacing:-.018em}#res mark{background:none;color:var(--gold);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}#res p{margin:0;padding:6px 12px 12px;color:var(--soft);font-size:15px}
+.foot{border-top:1px solid var(--hair);padding:11px 20px;color:var(--soft);font-size:13px;line-height:1.45}
+#toast{position:fixed;left:50%;bottom:28px;z-index:100;transform:translate(-50%,20px);opacity:0;pointer-events:none;display:flex;gap:10px;align-items:center;background:var(--ink);color:var(--bg);border-radius:99px;padding:12px 20px;font-size:15px;transition:transform .5s var(--ease),opacity .3s;white-space:nowrap}#toast.open{transform:translate(-50%,0);opacity:1}
+</style>
+<dialog id="drawer" aria-labelledby="dt"><div class="bar"><span class="mono text-soft" id="di"></span><button class="ic" data-close aria-label="Close"><svg class="i" style="width:20px;height:20px"><use href="#i-x"/></svg></button></div><div class="body" id="db"></div></dialog>
+<dialog id="pal" aria-label="Search my record"><form id="pf"><svg class="i"><use href="#i-search"/></svg><input id="q" type="text" placeholder="Ask about my work" aria-label="Ask about my work" autocomplete="off" spellcheck="false"><button type="button" class="ic" data-close aria-label="Close search"><svg class="i"><use href="#i-x"/></svg></button></form><div id="res" aria-live="polite"></div><div class="foot" id="foot"></div></dialog>
+<div id="toast" role="status"></div>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],root=document.documentElement;
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');if(calm)root.classList.add('calm');
+
+/* Contact address: put it between the quotes and the Copy email buttons appear. */
+const MAIL='atharvamartiwar12345@gmail.com';
+
+/* ---------- Diagrams that are easier to compute than to type ---------- */
+const boxes=(x,y,c,r,s,g)=>Array.from({length:c*r},(_,i)=>`<rect class="${[7,16,23].includes(i)?'gd':'h'}" x="${x+(i%c)*(s+g)}" y="${y+Math.floor(i/c)*(s+g)}" width="${s}" height="${s}" rx="1"/>`).join('');
+$('#chunks').innerHTML=boxes(230,124,6,6,10,5);$('#chunks2').innerHTML=boxes(126,56,5,5,6,4);
+const plane=(cx,cy,w,h)=>`M${cx} ${cy-h}L${cx+w} ${cy}L${cx} ${cy+h}L${cx-w} ${cy}Z`;
+$('#iso').innerHTML=[[224,'Data Factory'],[182,'ADLS Gen2'],[140,'Databricks'],[98,'Unity Catalog'],[56,'Data models']].map(([y,n],i)=>{const cx=172,w=132,h=34,top=i===4;
+return(i?`<path class="h" stroke-dasharray="2 5" d="M${cx-w} ${y}v42M${cx+w} ${y}v42M${cx} ${y+h}v42"/>`:'')+`<path class="${top?'g':'s'}" d="${plane(cx,y,w,h)}"/>`+[-.33,.33].map(k=>`<path class="h" opacity=".6" d="M${cx+w*(k-1)/2} ${y-h*(k+1)/2}L${cx+w*(k+1)/2} ${y-h*(k-1)/2}M${cx+w*(k-1)/2} ${y+h*(k+1)/2}L${cx+w*(k+1)/2} ${y+h*(k-1)/2}"/>`).join('')+`<path class="h" d="M${cx+w+6} ${y}h22"/><text class="${top?'k':''}" x="${cx+w+36}" y="${y+4}">${n}</text>`}).join('')+'<path class="fl" d="M172 224V60"/><circle class="gd" cx="172" cy="56" r="3"/>';
+
+const bell=(x0,x1,y0,h,label)=>{const X=z=>x0+(z+3.4)/6.8*(x1-x0),Y=z=>y0-h*Math.exp(-z*z/2),path=(a,b)=>Array.from({length:81},(_,i)=>{const z=a+(b-a)*i/80;return`${X(z).toFixed(1)} ${Y(z).toFixed(1)}`}).join('L'),Z=2.366,x=X(Z);
+return`${Array.from({length:41},(_,i)=>{const z=-3.2+i*.16;return`<path class="${z>Z?'gl':'h'}" opacity="${z>Z?1:.55}" d="M${X(z)} ${y0}V${Y(z)}"/>`}).join('')}<path class="h" d="M${x0} ${y0}H${x1}"/><path class="h" d="M${path(-3.4,Z)}"/><path class="gl" stroke-width="1.5" d="M${path(Z,3.4)}"/><path class="gl" stroke-dasharray="2 5" d="M${x} ${y0}V${y0-h*(label?.62:.76)}"/><circle class="gd" cx="${x}" cy="${Y(Z)}" r="3.5"/><text class="k" x="${label?x:x1}" y="${y0-h*(label?.62:.76)-12}" text-anchor="${label?'middle':'end'}">99.1 percentile</text><g text-anchor="middle">${[-2,-1,0,1,2].map(z=>`<text x="${X(z)}" y="${y0+24}">${z>0?'+':z<0?'−':''}${Math.abs(z)}σ</text>`).join('')}</g>${label?`<text x="${x0}" y="${y0-h+4}">Where 99.1 sits</text><text x="${x0}" y="${y0-h+22}">on a normal curve</text>`:''}`};
+$('#bell').innerHTML=bell(60,900,238,186,1);$('#bell2').innerHTML=bell(22,338,184,136,0);
+{const L=[[48,3],[136,5],[224,5],[312,2]].map(([x,n])=>Array.from({length:n},(_,i)=>[x,102+(i-(n-1)/2)*34])),hot=[1,3,2,0],P=L.map((l,i)=>l[hot[i]]);
+$('#net').innerHTML=L.slice(1).map((l,i)=>l.map(b=>L[i].map(a=>`<path class="h" opacity=".5" d="M${a}L${b}"/>`).join('')).join('')).join('')+`<path class="gl" d="M${P.map(p=>p.join(' ')).join('L')}"/>`+L.flat().map(p=>`<circle class="${P.includes(p)?'g':'s'}" cx="${p[0]}" cy="${p[1]}" r="9"/>`).join('')+'<text x="48" y="204" text-anchor="middle">Data</text><text x="180" y="204" text-anchor="middle">Learned layers</text><text x="312" y="204" text-anchor="middle">Decision</text>';
+const F=x=>168-(x-40)*.42,D=[-16,14,-9,20,-22,8,17,-14,-6,24,-19,11,-12,18,-8,10].map((d,i)=>[52+i*17.4,d]);
+$('#scatter').innerHTML='<path class="h" d="M36 28V180H336"/>'+D.map(([x,d])=>`<path class="h" stroke-dasharray="2 3" d="M${x} ${F(x)}V${F(x)+d}"/><circle class="s" cx="${x}" cy="${F(x)+d}" r="4"/>`).join('')+`<path class="gl" stroke-width="1.5" d="M40 ${F(40)}L332 ${F(332)}"/><text x="36" y="204">What we know</text><text x="336" y="204" text-anchor="end">What we predict</text>`}
+
+/* ---------- Case studies ---------- */
+const CASES={
+documind:{n:'01',t:'DocuMind, a <em>document agent</em>',lead:'People lose confidence in search when it returns three versions of the same file. DocuMind returns the current one, its related family and a reusable template, and shows where each answer came from.',
+arch:'130 documents in five formats become 331 chunks. Each question runs through two searches: bge-small embeddings in FAISS for meaning, and BM25 for exact words. Reciprocal-rank fusion merges the top 30 and a reranker keeps five. A separate version resolver reads title chains, in-file dates and provenance.',
+trade:[['Rules decide versions, not the model','The same inputs always give the same answer, and a reviewer can trace why a document won.'],['Two searches instead of one','Document codes and titles need exact matching, while questions in plain language need meaning. Each covers the other’s blind spot.'],['Refusing instead of guessing','When the documents hold no answer, the assistant says so. In pharma a confident wrong answer costs more than a gap.']],
+nums:[['15 of 15','version chains resolved'],['2 of 2','unanswerable questions refused'],['40 and 75','gold questions and automated tests']],out:'Template synthesis also flags any section covered by less than 70% of a document family.',try:1},
+cdisc:{n:'02',t:'Agentic <em>CDISC pipeline</em>',lead:'Turning collected trial data (SDTM) into analysis datasets (ADaM) takes careful manual programming. This design lets a language model speed up the planning without letting it touch the data.',
+arch:'Study workbooks load into a canonical model and a dependency graph. The model plans each derivation inside CDISC mapping rules and must answer in structured JSON. Deterministic PySpark, assembled from versioned building blocks, does the transformation. Schema checks, CDISC checks and regression tests run before a person reviews it.',
+trade:[['The model plans, it never writes data','Output stays reproducible, because the same approved plan always generates the same code.'],['Structured JSON over free text','A plan that breaks the schema can be rejected automatically, before anyone spends time reading it.'],['A human gate, at the cost of speed','Approval adds a step. In return, every transformation carries its lineage and a named decision.']],
+nums:[['3','kinds of check before review'],['1','human gate before anything moves on']],out:'The result is a reviewable pipeline design that separates AI-assisted planning from tested execution.',lab:1},
+archive:{n:'03',t:'Clinical <em>data archive</em>',lead:'A Fortune 50 company was setting up a data archival platform for its clinical records. My part was the data engineering: getting the data in, keeping it governed, and modelling it so people can use it.',
+arch:'I designed the Azure Data Factory pipelines that bring CTMS, QMS and document data into ADLS Gen2 as Parquet: one bulk load, then only what changed. A config table defines what each load does, and a connection control table manages the source connections. In Azure Databricks the archived data becomes Delta tables under a Unity Catalog design, with several data models built on top.',
+trade:[['Tables drive the pipelines','Load settings and connections live in control tables instead of being hard-coded, so adding a source means adding configuration, not another pipeline.'],['Bulk first, then changes only','One heavy load up front keeps later runs small and takes pressure off live systems.'],['The archive stays separate from the models','Archived data is kept as it arrived. Models are built on top, so they can change without touching the record.'],['Governance is part of the design','Unity Catalog sets out where data lives and who can reach it from the start, instead of being added at the end.']],
+nums:[['3–5 TB','estimated volume'],['4–5M','estimated files']],out:'The result is one governed path from source system to usable data model.'}};
+Object.assign(CASES,{
+maths:{n:'01',edu:1,t:'The mathematics <em>came first</em>',lead:'Mathematics and statistics were the subjects I always reached for. Solving a hard problem from first principles is still the part of the job I enjoy most.',
+gave:'JEE Main rewards speed and accuracy on problems with no obvious method. Preparing for it left me with two habits: break the problem down until each piece can be solved, and check the answer another way before trusting it.',
+trade:[['I size a problem before I solve it','A rough estimate on day one often shows whether an idea is worth building, before a client spends money on it.'],['I say how sure I am','A number without its uncertainty is half an answer. Clients make better decisions when they can see both.'],['I look under the model','Embeddings, ranking and evaluation are all applied mathematics. Knowing what happens inside makes failures easier to find and explain.']],
+nums:[['99.1','percentile in JEE Main'],['A+','in Applied Statistics, UT Austin'],['HD','High Distinction in Mathematics for AI, Deakin']],out:'I am ambitious, and I think long term. Tools will keep changing, so I have put my effort into the foundations that carry over to the next one.'},
+nit:{n:'02',edu:1,t:'Learning to think <em>in systems</em>',lead:'I studied electronics and electrical engineering at NIT Rourkela from 2020 to 2024. It is where I learned to see the whole system before touching any part of it.',
+gave:'Alongside the engineering core I studied data structures, probability and statistics, machine learning and databases. I also used GANs to create rare heartbeat examples for an arrhythmia classifier, and spent the summer of 2023 as a data science intern.',
+trade:[['I ask where the feedback is','A system without feedback drifts. Before launch I want to know how a client will notice when the AI is wrong.'],['I respect the limits','Every real system has constraints on cost, speed and access. I design inside them from the start instead of discovering them later.'],['I trace faults to the source','Engineers follow a bad signal back to where it began. I do the same with bad data.']],
+nums:[['4 years','of engineering training'],['62nd','of 1,000 teams, CiSTUP IISc machine learning contest']],out:'It gave me an engineer’s instinct: understand how the whole thing behaves, then change one part at a time.'},
+austin:{n:'03',edu:1,t:'Where mathematics <em>became models</em>',lead:'I took the postgraduate programme in AI and machine learning at UT Austin McCombs online, in my first year at ZS, so the theory and real client data arrived together.',
+gave:'The programme ran from applied statistics through supervised and unsupervised learning, model tuning and neural networks to language and vision, ending in a capstone project.',
+trade:[['I start with the simplest thing that works','A clear baseline shows whether a complex model is earning its cost.'],['I agree what good means first','Choosing the measure of success with the client, before building, avoids arguments about results afterwards.'],['I explain it without the jargon','If the people who depend on a model cannot follow it, they will not trust it or use it.']],
+nums:[['A+','in applied statistics, supervised and unsupervised learning'],['A+','in neural networks and the capstone'],['4.18','overall GPA']],out:'It turned a love of mathematics into a working toolkit.'},
+deakin:{n:'04',edu:1,t:'From models <em>to solutions</em>',lead:'I began the Master of Data Science at Deakin University as soon as the UT Austin programme ended, again while working at ZS. It took me from building models to building the solution around them.',
+gave:'The units covered data wrangling, real world analytics, modern data science, mathematics for artificial intelligence and engineering AI solutions. Together they trace the path a client project takes, from untidy data to something people use.',
+trade:[['I take data quality seriously','Most of a project’s risk sits in the data, so that is where I look first.'],['I treat a model as one part of the solution','Pipelines, interfaces, monitoring and people decide whether it works in practice.'],['I keep learning on purpose','Two programmes back to back, alongside client work, taught me to pick up a new field quickly and keep delivering.']],
+nums:[['HD','High Distinction in Mathematics for AI'],['HD','High Distinction in Modern Data Science'],['4.17','overall GPA, out of 5']],out:'It is the clearest sign of how I plan: in years, with each step building on the last.'}});
+const LAB=[{f:'EXDOSE > 0',c:[[1,'One row per subject'],[1,'Dates parse as ISO 8601'],[0,'Placebo subjects lost their start date. Their dose is recorded as 0, so this filter drops them']]},{f:'EXDOSE > 0 or (EXDOSE = 0 and EXTRT contains PLACEBO)',c:[[1,'One row per subject'],[1,'Dates parse as ISO 8601'],[1,'Placebo subjects keep their start date']]}];
+let lab=0,labDone=false;
+function drawLab(){const b=$('#lab');if(!b)return;const L=LAB[lab],bad=L.c.some(x=>!x[0]);
+b.innerHTML=`<div>${lab?'Revised plan, after your review':'The model proposes a plan for first dose date'}<pre>{
+  "target": "ADSL.TRTSDT",
+  "source": "EX.EXSTDTC",
+  "method": "first_date",
+  "filter": <b>"${esc(L.f)}"</b>
+}</pre></div><div>${labDone?'Approved. Source and decision are recorded.':bad?'One check failed, so approval is blocked':'All checks passed'}<ul>${L.c.map(x=>`<li class="${x[0]?'':'bad'}"><svg class="i" role="img" aria-label="${x[0]?'Passed':'Failed'}"><use href="#i-${x[0]?'check':'x'}"/></svg>${esc(x[1])}</li>`).join('')}</ul><div class="flex flex-wrap gap-2"><button class="pill solid" id="l1" ${bad||labDone?'disabled':''}>Approve</button><button class="pill line" id="l0" ${bad?'':'disabled'}>Send back</button>${labDone?'<button class="pill line" id="l2">Start again</button>':''}</div></div>`}
+document.addEventListener('click',e=>{const id=e.target.id;if(id==='l0'){lab=1;drawLab();$('#l1').focus()}else if(id==='l1'){labDone=true;drawLab();$('#l2').focus()}else if(id==='l2'){lab=0;labDone=false;drawLab();$('#l0').focus()}});
+
+/* ---------- Dialogs: open, animate out, Escape and backdrop ---------- */
+const show=d=>{if(d.open)return;d.showModal();root.style.overflow='hidden';void d.offsetWidth;d.classList.add('open')};
+const hide=(d,then)=>{if(!d.open)return then?.();d.classList.remove('open');setTimeout(()=>{if(d.open)d.close();then?.()},calm?0:d.id==='pal'?200:420)};
+for(const d of $$('dialog')){d.addEventListener('cancel',e=>{e.preventDefault();hide(d)});d.addEventListener('close',()=>{d.classList.remove('open');if(!$('dialog[open]'))root.style.overflow=''});
+d.addEventListener('click',e=>{if(e.target.closest('[data-close]'))return hide(d);if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)hide(d)}})}
+let current=null;
+function openCase(k){const c=CASES[k];if(!c)return;current=k;lab=0;labDone=false;$('#di').innerHTML=`<span style="color:var(--gold)">${c.n}</span>&ensp;${c.edu?'Education':'Case study'}`;
+$('#db').innerHTML=`<h3 id="dt">${c.t}</h3><p style="font-size:17px">${c.lead}</p><div class="fig" id="dfig" aria-hidden="true"></div><h4>${c.edu?'What it gave me':'Architecture'}</h4><p>${c.edu?c.gave:c.arch}</p>${c.lab?'<h4>Try the review step</h4><p>A worked example on public CDISC variables, not client code.</p><div class="lab" id="lab"></div>':''}<h4>${c.edu?'How it shows up with clients':'Key trade-offs'}</h4><dl>${c.trade.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl><h4>${c.edu?'In numbers':'Outcome'}</h4><div class="nums">${c.nums.map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')}</div><p>${c.out}</p>${c.try?'<p style="margin-top:28px"><button class="pill line" id="tryit">Try the same idea on my own record</button></p>':''}`;
+$('#dfig').append(...$$(`[data-case=${k}] .fig>svg`).map(s=>{const n=s.cloneNode(true);n.querySelectorAll('[id]').forEach(x=>x.removeAttribute('id'));return n}));drawLab();show($('#drawer'));$('#drawer').scrollTop=0}
+$$('[data-case]').forEach(b=>b.addEventListener('click',()=>openCase(b.dataset.case)));
+document.addEventListener('click',e=>{if(e.target.id==='tryit')hide($('#drawer'),()=>palette('How do you test a RAG system?'))});
+
+/* ---------- Command palette: BM25 + character trigrams, merged by reciprocal-rank fusion ---------- */
+const DOCS=[
+['documind','DocuMind','I built DocuMind, a retrieval-augmented assistant that finds the authoritative current document across fragmented repositories and cites its source.','rag llm genai generative ai language model built project search agent'],
+['documind','DocuMind, retrieval','It searches 331 chunks from 130 documents with FAISS vector search and BM25 keywords, merges the top 30 by reciprocal-rank fusion and reranks to the best five.','hybrid embedding vector database rag retrieval how works bge'],
+['documind','DocuMind, evaluation','I test retrieval against 40 gold-standard questions and 75 automated tests, and check that unanswerable questions are refused.','evaluate evaluation eval testing rag system quality measure hallucination accuracy'],
+['documind','DocuMind, versions','A deterministic resolver picks the current version from title chains, in-file dates and provenance. It resolved 15 of 15 version chains.','version rule'],
+['cdisc','CDISC pipeline','I designed a pipeline that takes SDTM trial data to ADaM under CDISC rules, with an LLM planning each derivation.','clinical standard agent agentic sdtm adam llm genai built'],
+['cdisc','CDISC pipeline, control','The language model only writes a structured JSON plan. Versioned PySpark runs it, with schema checks, lineage, regression tests and human approval.','llm agent agentic safety guardrail audit compliance trust structured output'],
+['archive','Clinical archive','I designed the data engineering for a Fortune 50 company’s clinical data archive on Azure, sized for an estimated 4 to 5 million files.','cloud azure architecture databricks platform adf data lake adls archival fortune'],
+['archive','Clinical archive, pipelines','I designed its Azure Data Factory pipelines into ADLS Gen2, driven by a config table and a connection control table, with a bulk load followed by changes only.','adf etl ingestion metadata driven incremental connector orchestration'],
+['archive','Clinical archive, models','I designed its Unity Catalog structure in Azure Databricks and built several data models on top of the archived data.','governance modelling modeling delta lakehouse warehouse schema'],
+['#method','How I work with clients','I work directly with pharma clients to understand their goals, workflows and data, then prototype and build AI and data systems around them.','forward deployed engineer fde customer facing consulting stakeholder requirement prototype discovery embedded'],
+['#experience','ATOMIC','I built PySpark and SQL pipelines that harmonise country, site, trial and investigator data for clinical trial planning.','etl pipeline spark data engineering lake clinical'],
+['#experience','ATOMIC, reliability','I improved Kedro workflow reliability by 75%.','orchestration improvement impact result'],
+['#experience','Workbench migration','I moved a client’s data science workbench from PostgreSQL and R to Databricks, PySpark and AWS. Its run time fell from 90 to 50 minutes.','cloud platform aws faster performance impact result etl spark'],
+['#experience','ZS Associates','I have worked at ZS Associates in Pune since January 2024 as a data engineer in pharma R&D.','job company employer years experience role current where live based location long'],
+['#experience','Celebal Technologies','As an intern I compared 12 regression models for air quality. XGBoost performed best, and I deployed it as a Flask web app.','machine learning model intern internship deploy'],
+['maths','Mathematics','Mathematics and statistics were my go-to subjects. I scored at the 99.1 percentile in JEE Main, India’s national engineering entrance exam.','math maths stats statistic strong foundation jee mains percentile exam school entrance'],
+['deakin','Deakin University','I completed a Master of Data Science at Deakin University in January 2026, with a GPA of 4.17 out of 5 and a High Distinction in Mathematics for AI, while working at ZS.','degree education university masters study studied postgraduate college'],
+['austin','UT Austin McCombs','I completed a postgraduate programme in AI and machine learning at UT Austin McCombs in January 2025, with a GPA of 4.18 and an A+ in applied statistics, while working at ZS.','degree education university study studied college texas'],
+['nit','NIT Rourkela','My first degree is a B.Tech. in electronics and electrical engineering from NIT Rourkela, finished in 2024.','bachelor education university study studied college undergraduate'],
+['#education','Certifications','I am a Databricks Certified Generative AI Engineer Associate and a Databricks Certified Associate Developer for Apache Spark.','certificate certification certified genai'],
+['#education','Competitions','I ranked 62nd of 1,000 teams in the CiSTUP IISc machine learning contest and 2nd in AlgoUniversity’s graph theory contest.','kaggle competition award achievement hackathon algorithm dsa rank win won'],
+['#education','Badminton','I played badminton at the U-15 nationals.','sport hobby outside interest play fun'],
+['#contact','Contact','You can reach me on WhatsApp, on LinkedIn or by email. I am happy to talk.','reach contact message phone whatsapp email linkedin chat call hire connect'],
+['#stack','Application stack','I build services and interfaces with Python, FastAPI, Flask, TypeScript and React, and ship them with Docker and GitLab CI/CD.','software backend frontend api devops deploy programming code coding skill'],
+['#stack','AI stack','I work with LLM APIs, MCP, agents, structured outputs, retrieval and evaluation.','llm genai agent tool framework generative ai skill protocol']];
+const STOP=new Set('a an and are at be been but by can could did do does done for from had has have he her him his how i if in into is it its me my of on or out she so some that the their them then there these they this to up us was we were what when where which who why will with would you your atharva martiwar about any ever tell know knows use used using work worked working experience experienced good well much many kind year have'.split(' '));
+const stem=w=>w.length<5?w.replace(/([^s])s$/,'$1'):w.replace(/ies$/,'y').replace(/(ations?|ated?|ating|ing|ers?|ed|es|s|e)$/,'')||w;
+const words=s=>s.toLowerCase().replace(/ci\/cd/g,'cicd').replace(/r&d/g,'rnd').match(/[a-z0-9+]+/g)||[],terms=s=>words(s).filter(w=>!STOP.has(w)).map(stem);
+const grams=s=>{const g={};for(const w of words(s).filter(w=>!STOP.has(w))){const p=' '+w+' ';for(let i=0;i<p.length-2;i++){const t=p.slice(i,i+3);g[t]=(g[t]||0)+1}}return g};
+const count=xs=>{const m={};for(const x of xs)for(const k of new Set(x))m[k]=(m[k]||0)+1;return m};
+const N=DOCS.length,IDX=DOCS.map(d=>{const s=d[1]+' '+d[2]+' '+d[3];return{t:terms(s),g:grams(s)}}),DF=count(IDX.map(d=>d.t)),GF=count(IDX.map(d=>Object.keys(d.g))),AV=IDX.reduce((a,d)=>a+d.t.length,0)/N;
+const idf=t=>Math.log(1+(N-(DF[t]||0)+.5)/((DF[t]||0)+.5)),gw=g=>Math.log(1+N/(GF[g]||.5));
+const near=(t,last)=>{if(DF[t])return t;if(last&&t.length>2){const p=Object.keys(DF).find(v=>v.startsWith(t));if(p)return p}if(t.length<5)return null;const a=Object.keys(grams(t));let b=null,s=.62;for(const v in DF){if(Math.abs(v.length-t.length)>2)continue;const h=Object.keys(grams(v)),x=2*a.filter(k=>h.includes(k)).length/(a.length+h.length);if(x>s){s=x;b=v}}return b};
+function search(q){
+  const raw=words(q).filter(w=>!STOP.has(w)),pairs=raw.map((w,i)=>[w,near(stem(w),i===raw.length-1)]),hit=pairs.filter(p=>p[1]).map(p=>p[1]),miss=[...new Set(pairs.filter(p=>!p[1]).map(p=>p[0]))];
+  const got=hit.reduce((a,t)=>a+idf(t),0),lost=miss.length*Math.log(1+N/.5);if(!hit.length||got/(got+lost)<.35)return{miss,none:true,empty:!raw.length};
+  const bm=IDX.map(d=>hit.reduce((a,t)=>{const f=d.t.filter(x=>x===t).length;return a+idf(t)*f*2.2/(f+1.2*(.25+.75*d.t.length/AV))},0)),qg=grams(raw.join(' '));
+  const cos=IDX.map(d=>{let a=0,b=0,c=0;for(const g in qg){b+=(qg[g]*gw(g))**2;if(d.g[g])a+=qg[g]*d.g[g]*gw(g)**2}for(const g in d.g)c+=(d.g[g]*gw(g))**2;return a/Math.sqrt(b*c||1)});
+  const rank=s=>{const r=[];s.map((_,i)=>i).sort((a,b)=>s[b]-s[a]).forEach((d,i)=>r[d]=i+1);return r},kr=rank(bm),vr=rank(cos);
+  return{miss,hit,top:DOCS.map((d,i)=>({d,i,k:kr[i],v:vr[i],s:1/(60+kr[i])+1/(60+vr[i])})).filter(x=>bm[x.i]).sort((a,b)=>b.s-a.s||bm[b.i]-bm[a.i]).slice(0,4)}}
+const light=(s,hit)=>s.split(/([A-Za-z0-9]+)/).map(w=>hit.includes(stem(w.toLowerCase()))&&!STOP.has(w.toLowerCase())?`<mark>${esc(w)}</mark>`:esc(w)).join('');
+const IDEAS=['How do you work with clients?','What have you built with LLMs?','How do you test a RAG system?','How strong is your maths?','Can you fly a helicopter?'];let cur=0;
+function render(){
+  const q=$('#q').value.trim(),o=$('#res');let h;
+  if(!q)h=`<div class="mono">Try asking</div>${IDEAS.map(t=>`<button data-q="${esc(t)}">${t}</button>`).join('')}<div class="mono">Go to</div>${[['work','Work'],['method','Method'],['experience','Experience'],['education','Education'],['stack','Stack'],['contact','Contact']].map(([a,b])=>`<button data-go="#${a}">${b}</button>`).join('')}`;
+  else{const r=search(q);h=r.empty?'<p style="padding-top:16px">Keep typing. Name a project, a skill or a place I studied.</p>':r.none?`<blockquote>My record doesn’t answer that.</blockquote><p>Nothing here mentions ${r.miss.map(m=>'“'+esc(m)+'”').join(' or ')}. I would rather say so than guess.</p>`:
+  `<blockquote>${light(r.top[0].d[2],r.hit)}</blockquote>${r.miss.length?`<p>Not in my record: ${r.miss.map(esc).join(', ')}.</p>`:''}<div class="mono">Sources</div>${r.top.map(x=>`<button data-go="${x.d[0]}"><span>${esc(x.d[1])}</span><span class="r">words ${x.k}, pattern ${x.v}, score ${x.s.toFixed(4)}</span></button>`).join('')}`}
+  o.innerHTML=h;o.scrollTop=0;cur=0;mark()}
+const mark=()=>$$('#res button').forEach((b,i)=>b.classList.toggle('cur',i===cur));
+const go=t=>hide($('#pal'),()=>{if(t[0]==='#')$(t).scrollIntoView();else openCase(t)});
+function palette(q=''){$('#q').value=q;render();show($('#pal'));$('#q').focus()}
+$('#foot').textContent=`Searches ${N} facts in your browser with BM25 and trigram matching, merged by rank fusion. No model writes these answers.`;
+$('#ask').addEventListener('click',()=>palette());$('#q').addEventListener('input',render);$('#pf').addEventListener('submit',e=>{e.preventDefault();$$('#res button')[cur]?.click()});
+$('#res').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.q){$('#q').value=b.dataset.q;render();$('#q').focus()}else go(b.dataset.go)});
+$('#res').addEventListener('pointermove',e=>{const i=$$('#res button').indexOf(e.target.closest('button'));if(i>=0&&i!==cur){cur=i;mark()}});
+$('#q').addEventListener('keydown',e=>{const n=$$('#res button').length,d={ArrowDown:1,ArrowUp:-1}[e.key];if(!d||!n)return;e.preventDefault();cur=(cur+d+n)%n;mark();$$('#res button')[cur].scrollIntoView({block:'nearest'})});
+if(!/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent))$('#key').textContent='Ctrl K';
+addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();$('#pal').open?hide($('#pal')):$('#drawer').open?hide($('#drawer'),()=>palette()):palette()}});
+
+/* ---------- Theme, copy, clock, nav, reveals, hover ---------- */
+const listeners=[];const setMode=m=>{m==='light'?root.dataset.mode='light':delete root.dataset.mode;$('#mode').setAttribute('aria-label',m==='light'?'Switch to dark mode':'Switch to light mode');listeners.forEach(f=>f())};
+setMode(root.dataset.mode||'dark');$('#mode').addEventListener('click',()=>{const m=root.dataset.mode==='light'?'dark':'light';setMode(m);try{localStorage.setItem('am-mode',m)}catch{}});
+let tt;const toast=(s,ok=1)=>{const t=$('#toast');t.innerHTML=(ok?'<svg class="i"><use href="#i-check"/></svg>':'')+esc(s);t.classList.add('open');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('open'),2400)};
+if(MAIL){$('#mail').textContent=MAIL;$('#mail').hidden=false;$$('[data-copy]').forEach(b=>b.hidden=false);$$('[data-alt]').forEach(b=>b.hidden=true)}
+$$('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(MAIL);toast('Email copied')}catch{const a=$('#mail');a.scrollIntoView({block:'center'});getSelection().selectAllChildren(a);toast('Email selected, press copy',0)}}));
+const talk=$('#talk'),ways=$('#ways'),openWays=o=>{ways.hidden=!o;talk.setAttribute('aria-expanded',o)};
+talk.addEventListener('click',()=>openWays(ways.hidden));ways.addEventListener('click',()=>openWays(false));document.addEventListener('pointerdown',e=>{if(!e.target.closest('.talk'))openWays(false)});
+$('.talk').addEventListener('keydown',e=>{if(e.key==='Escape'&&!ways.hidden){openWays(false);talk.focus()}});$('.talk').addEventListener('focusout',e=>{if(e.relatedTarget&&!e.relatedTarget.closest('.talk'))openWays(false)});
+const tf=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',second:'2-digit'}),clock=()=>$('#clock').textContent=`Pune, ${tf.format(new Date())} IST`;clock();setInterval(clock,1000);
+const secs=$$('#nav a').map(a=>[a,$(a.getAttribute('href'))]);
+const spy=()=>{let on=null;for(const[a,s]of secs)if(s.getBoundingClientRect().top<innerHeight*.45)on=a;if(innerHeight+scrollY>=root.scrollHeight-4)on=secs.at(-1)[0];for(const[a]of secs){a.classList.toggle('on',a===on);a===on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')}};
+const rvIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');rvIO.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});$$('.rv').forEach(e=>rvIO.observe(e));
+$$('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}));
+if(fine&&!calm)$$('.mag').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.14}px,${(e.clientY-r.top-r.height/2)*.22}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
+
+/* ---------- Method: scroll position picks the step and drives the particle shape ---------- */
+const track=$('#track'),lis=$$('#steps li');let stage=0;
+const method=()=>{const r=track.getBoundingClientRect(),p=Math.min(1,Math.max(0,(64-r.top)/(r.height-innerHeight+64)));stage=p*4.999;const i=Math.min(4,Math.floor(stage));if(!calm)lis.forEach((l,j)=>{l.classList.toggle('on',j===i);$('button',l).setAttribute('aria-expanded',j===i)})};
+lis.forEach((l,j)=>$('button',l).addEventListener('click',()=>{if(!calm)scrollTo({top:scrollY+track.getBoundingClientRect().top-64+(track.offsetHeight-innerHeight+64)*(j+.45)/5})}));
+let tick=false;const onScroll=()=>{if(!tick){tick=true;requestAnimationFrame(()=>{tick=false;spy();method()})}};addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);spy();method();
+
+/* ---------- WebGL (three.js), loaded after the page is usable ---------- */
+const col=n=>getComputedStyle(root).getPropertyValue(n).trim();
+function gl(){
+  const T=window.THREE;
+  const make=(cv,cam,geo,vs,uni,frame)=>{
+    let r;try{r=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:false,powerPreference:'low-power'})}catch{return}
+    const scene=new T.Scene(),d=Math.min(devicePixelRatio||1,1.75),u={t:{value:0},px:{value:d},ink:{value:new T.Color()},gold:{value:new T.Color()},k:{value:1},...uni};
+    const pts=new T.Points(geo,new T.ShaderMaterial({uniforms:u,transparent:true,depthWrite:false,depthTest:false,vertexShader:'uniform float t,px;attribute float seed;varying float a,g;\n'+vs,fragmentShader:'uniform vec3 ink,gold;uniform float k;varying float a,g;void main(){float d=length(gl_PointCoord-.5);gl_FragColor=vec4(mix(ink,gold,g),a*k*smoothstep(.5,.34,d));}'}));
+    pts.frustumCulled=false;scene.add(pts);r.setPixelRatio(d);
+    let vis=false,run=false,t0=performance.now();const once=()=>{frame(u,pts,calm?4:(performance.now()-t0)/1000);r.render(scene,cam)};
+    const paint=()=>{u.ink.value.set(col('--ink'));u.gold.value.set(col('--dot'));u.k.value=root.dataset.mode==='light'?.95:.85;once()};
+    const size=()=>{const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;r.setSize(w,h,false);cam.aspect=w/h;frame.size?.(cam,w,h,u);cam.updateProjectionMatrix();once()};
+    const loop=()=>{if(!vis||document.hidden){run=false;return}once();requestAnimationFrame(loop)},start=()=>{if(!calm&&!run&&vis){run=true;requestAnimationFrame(loop)}};
+    const visIO=new IntersectionObserver(([e])=>{vis=e.isIntersecting;start()});visIO.observe(cv);document.addEventListener('visibilitychange',start);const szRO=new ResizeObserver(size);szRO.observe(cv);listeners.push(paint);size();paint();cv.classList.add('on')};
+  const attr=(g,n,a,s)=>g.setAttribute(n,new T.BufferAttribute(new Float32Array(a),s));
+
+  /* Hero: noise on the left settles into a lattice on the right. The pointer brings order wherever it goes. */
+  { const C=innerWidth<700?86:190,Q=innerWidth<700?40:52,p=[],s=[];for(let j=0;j<Q;j++)for(let i=0;i<C;i++){p.push(i/(C-1)*2-1,0,j/(Q-1));s.push(Math.random())}
+    const g=new T.BufferGeometry();attr(g,'position',p,3);attr(g,'seed',s,1);const cam=new T.PerspectiveCamera(38,2,.1,60),m=new T.Vector2(9,9),to=new T.Vector2(9,9),cv=$('#field');cam.position.set(0,2.5,7.2);cam.lookAt(0,.35,0);
+    if(fine)$('.hero').addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();to.set((e.clientX-r.left)/r.width*2-1,1-(e.clientY-r.top)/r.height*2);if(m.x>5)m.copy(to)});$('.hero').addEventListener('pointerleave',()=>to.set(to.x,9));
+    const frame=(u,_,t)=>{u.t.value=t;m.lerp(to,.07);u.m.value.copy(m)};frame.size=(c,w,h,u)=>{u.asp.value=w/h;u.w.value=Math.max(2.1,2.55*w/h)};
+    make(cv,cam,g,`uniform vec2 m;uniform float asp,w;void main(){vec3 q=vec3(position.x*w,0.,4.4-position.z*9.);q.y=.10*sin(q.x*1.1+t*.5)*cos(q.z*.8-t*.3);
+      vec4 c0=projectionMatrix*modelViewMatrix*vec4(q,1.);vec2 n=c0.xy/c0.w;float near=smoothstep(.42,.05,length((n-m)*vec2(asp*.55,1.)));
+      float o=smoothstep(-.42,.4,position.x+.22*(seed-.5));o=max(o,near);float f=seed*6.283;
+      vec3 v=vec3(sin(t*.31+f*7.),.55+.9*sin(t*.23+f*13.)+seed*.5,cos(t*.27+f*5.));q+=v*vec3(.55,1.05,.6)*(1.-o);
+      vec4 e=modelViewMatrix*vec4(q,1.);gl_Position=projectionMatrix*e;g=step(.972,seed)*step(.5,o);
+      a=mix(.34,.8,o)*smoothstep(1.,.55,position.z)*(.45+.55*seed)+g*.4;gl_PointSize=max(1.3,px*(1.3+1.*seed+g*1.4)*8./-e.z);}`,{m:{value:m.clone()},asp:{value:2},w:{value:4}},frame) }
+
+  /* Method: five shapes, one per step. Scatter, clusters, two options, a test grid, a guarded core. */
+  { const n=innerWidth<700?2800:5600,P=[[],[],[],[],[]],s=[],ball=()=>{const a=Math.random()*6.283,z=Math.random()*2-1,q=Math.sqrt(1-z*z);return[Math.cos(a)*q,z,Math.sin(a)*q]};const cc=Math.ceil(Math.sqrt(n));
+    for(let i=0;i<n;i++){s.push(Math.random());const b=ball(),r=Math.cbrt(Math.random());P[0].push(...b.map(v=>v*(.3+r*1.2)));
+      const k=i%4,c=[[-.85,.72,0],[.85,.62,.2],[-.8,-.72,.2],[.86,-.76,-.1]][k],b1=ball(),r1=.42*Math.cbrt(Math.random());P[1].push(...b1.map((v,j)=>c[j]+v*r1));
+      const L=i%3===0,h=L?.42:.62,e=[0,1,2].map(()=>Math.round((Math.random()*2-1)*(L?4:7))/(L?4:7)*h);P[2].push(e[0]+(L?-1:.72),e[1],e[2]);
+      P[3].push(((i%cc)/(cc-1)*2-1)*1.32,(Math.floor(i/cc)/(cc-1)*2-1)*1.32,0);
+      if(i%4){const y=1-2*(i+.5)/n,q=Math.sqrt(1-y*y),a=i*2.39996;P[4].push(Math.cos(a)*q*.78,y*.78,Math.sin(a)*q*.78)}else{const a=i/n*6.283*7,w=(Math.random()-.5)*.03;P[4].push(Math.cos(a)*(1.34+w),w,Math.sin(a)*(1.34+w))}}
+    const g=new T.BufferGeometry();attr(g,'position',P[0],3);attr(g,'seed',s,1);P.forEach((a,i)=>attr(g,'p'+i,a,3));const cam=new T.PerspectiveCamera(34,1,.1,40);cam.position.set(0,.45,5.3);cam.lookAt(0,0,0);let at=0;
+    const frame=(u,o,t)=>{at+=(stage-at)*.08;u.t.value=t;u.s.value=at;const flat=Math.max(0,1-Math.abs(at-3.4)*1.3),two=Math.max(0,1-Math.abs(at-2.4)*1.3);o.rotation.y=Math.sin(t*.22)*.7*(1-flat*.85)*(1-two*.5);o.rotation.x=.18*Math.sin(t*.17)+(at>4?.22*Math.min(1,(at-4)*2):0)};
+    frame.size=(c,w,h,u)=>{u.z.value=Math.min(1,Math.max(.55,h/480));c.position.z=w<h?5.3*Math.max(1,h/w*.95):5.3};
+    make($('#morph'),cam,g,`uniform float s,z;attribute vec3 p0,p1,p2,p3,p4;void main(){float d=seed*.22;
+      float a1=smoothstep(.62+d,1.02+d*.6,s),a2=smoothstep(1.62+d,2.02+d*.6,s),a3=smoothstep(2.62+d,3.02+d*.6,s),a4=smoothstep(3.62+d,4.02+d*.6,s);
+      vec3 q=mix(mix(mix(mix(p0,p1,a1),p2,a2),p3,a3),p4,a4);float f=seed*6.283,mv=a1*(1.-a1)+a2*(1.-a2)+a3*(1.-a3)+a4*(1.-a4);
+      q+=vec3(sin(t*.5+f*3.),cos(t*.43+f*5.),sin(t*.37+f*7.))*(.10*(1.-a1)+.012+mv*.5);
+      vec4 e=modelViewMatrix*vec4(q,1.);gl_Position=projectionMatrix*e;float ring=step(1.2,length(p4.xz))*a4,win=a2*(1.-a3)*step(.05,p2.x)*step(.75,seed),row=a3*(1.-a4)*step(.985,seed);
+      g=clamp(ring+win+row+step(.988,seed),0.,1.);a=clamp((.42+.55*seed)*smoothstep(9.4,4.2,-e.z)*1.25+g*.35,0.,1.);gl_PointSize=max(1.4,px*z*(2.1+seed*1.2+g*.8)*5.4/-e.z);}`,{s:{value:0},z:{value:1}},frame) }
+}
+const lib=document.createElement('script');lib.src='https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js';lib.onload=gl;document.head.append(lib);
+
+/* Keep an open view across a republish */
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({q:$('#pal').open?$('#q').value:null,c:$('#drawer').open?current:null}));
+const boot=d=>{if(d?.c)openCase(d.c);else if(d?.q!=null)palette(d.q)};hot?.ready?hot.ready(boot):boot(hot?.data);
+}
+</script>
+</body>
+</html>
