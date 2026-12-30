@@ -50,7 +50,7 @@ button{cursor:pointer}:focus-visible{outline:1px solid var(--dot);outline-offset
 </style>
 <header class="top"><div class="mx-auto flex h-16 max-w-5xl items-center gap-2 px-6">
 <a href="#top" class="mr-auto flex items-center gap-3 font-medium tracking-tight"><span class="grid h-8 w-8 place-items-center rounded-full border border-hair text-[17px] leading-none"><em>a</em></span><span class="whitespace-nowrap">Atharva Martiwar</span></a>
-<nav class="mono hidden items-center gap-4 !text-[11px] lg:flex" aria-label="Main" id="nav"><a href="#work">01 Work</a><a href="#method">02 Method</a><a href="#domain">03 Domain</a><a href="#experience">04 Experience</a><a href="#education">05 Education</a><a href="#stack">06 Stack</a><a href="#contact">07 Contact</a></nav>
+<nav class="mono hidden items-center gap-4 !text-[11px] lg:flex" aria-label="Main" id="nav"><a href="#work">01 Work</a><a href="#method">02 Method</a><a href="#experience">03 Experience</a><a href="#education">04 Education</a><a href="#domain">05 Domain</a><a href="#stack">06 Stack</a><a href="#contact">07 Contact</a></nav>
 <button class="ic lg:ml-3" id="ask" aria-label="Search my record and navigate"><svg class="i"><use href="#i-search"/></svg><kbd class="mono hidden sm:inline" id="key">⌘K</kbd></button>
 <button class="ic -mr-3" id="mode" aria-label="Switch to light mode"><svg class="i sun"><use href="#i-sun"/></svg><svg class="i moon"><use href="#i-moon"/></svg></button>
 </div></header>
@@ -190,16 +190,6 @@ button{cursor:pointer}:focus-visible{outline:1px solid var(--dot);outline-offset
 #stage{gap:0;margin-top:clamp(24px,4.5vh,44px)}.pane{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .25s,transform .25s,visibility 0s .25s}
 .pane.past{transform:translateY(-14px)}.pane.now{opacity:1;visibility:visible;transform:none;transition:opacity .5s var(--ease) .12s,transform .5s var(--ease) .12s,visibility 0s .12s}}
 </style>
-<section class="sec" id="domain"><div class="mx-auto max-w-5xl px-6 py-28 md:py-36">
-<div class="rv idx mono"><b>03</b>Pharma and biotech domain</div>
-<h2 class="rv mt-6 max-w-3xl">Behind every row of data <em>there is a patient.</em></h2>
-<p class="rv mt-8 max-w-2xl text-[17px] text-soft sm:text-lg">Pharma and biotech is where I have worked so far. It taught me to learn where data comes from, and what it means, before I build on it. Scroll to follow a clinical trial from plan to archive.</p>
-<div class="trail" id="trail"><div class="hold"><nav class="life" aria-label="Stages of clinical trial data" id="life"><div class="ln" aria-hidden="true"><i></i></div></nav><div id="stage"></div></div></div>
-<div class="terms"><div class="row rv"><div class="mono text-soft pt-1">Source systems</div><p class="text-lg tracking-tight">I have brought data from clinical trial management (CTMS), quality management (QMS) and document systems into new platforms</p></div>
-<div class="row rv"><div class="mono text-soft pt-1">Standards and care</div><p class="text-lg tracking-tight">CDISC SDTM and ADaM, data lineage, audit trails, governed access, human review of AI output</p></div>
-<div class="row rv !pb-0"><div class="mono text-soft pt-1">Beyond pharma</div><p class="text-lg tracking-tight">I am open to other fields. Learning the domain first, tracing the data and keeping people in control matter wherever a wrong answer has consequences.</p></div></div>
-</div></section>
-
 <style>
 .row{display:grid;gap:8px 48px;padding:36px 0;border-top:1px solid var(--hair)}@media(min-width:768px){.row{grid-template-columns:270px 1fr}}
 .row h3{font-size:22px;line-height:1.25}.row ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px;color:var(--soft);max-width:62ch}
@@ -207,7 +197,7 @@ button{cursor:pointer}:focus-visible{outline:1px solid var(--dot);outline-offset
 .cred{display:grid;grid-template-columns:1fr auto;gap:2px 24px;padding:14px 0;border-top:1px solid var(--hair)}.cred:first-child{border:0;padding-top:0}.cred span:nth-child(3){color:var(--soft);grid-column:1/-1;font-size:15px}
 </style>
 <section class="sec" id="experience"><div class="mx-auto max-w-5xl px-6 py-28 md:py-36">
-<div class="rv idx mono"><b>04</b>Experience</div>
+<div class="rv idx mono"><b>03</b>Experience</div>
 <h2 class="rv mt-6 mb-16 max-w-3xl">Client delivery since <em>January 2024.</em></h2>
 <div class="row rv"><div><div class="mono text-soft">Jan 2024 – present</div><div class="mt-1">ZS Associates, Pune</div></div><div><h3>Data Engineer, Pharma R&amp;D</h3><ul><li><span>Works directly with pharma clients to turn goals, workflows and data into AI and data systems on AWS, Azure and Databricks.</span></li><li><span>Behind DocuMind, the agentic CDISC pipeline and the clinical archive, all three since May 2026.</span></li></ul></div></div>
 <div class="row rv"><div><div class="mono text-soft">Jun 2024 – Apr 2026</div><div class="mt-1">ZS engagement</div></div><div><h3>ATOMIC, clinical trial optimisation</h3><ul><li><span>Built PySpark and SQL pipelines that publish harmonised trial data for planning features and analytics.</span></li><li><span>Improved Kedro workflow reliability by <strong>75%</strong>.</span></li></ul></div></div>
@@ -216,7 +206,7 @@ button{cursor:pointer}:focus-visible{outline:1px solid var(--dot);outline-offset
 </div></section>
 
 <section class="sec" id="education"><div class="mx-auto max-w-5xl px-6 py-28 md:py-36">
-<div class="rv idx mono"><b>05</b>Education and research</div>
+<div class="rv idx mono"><b>04</b>Education and research</div>
 <h2 class="rv mt-6 max-w-3xl">Engineering, AI and data science, <em>grounded in mathematics.</em></h2>
 <p class="rv mt-8 max-w-2xl text-[17px] text-soft sm:text-lg">Mathematics and statistics were always my go-to subjects. They are still how I work with a client: define the problem, measure it, and be honest about what the data can support.</p>
 <div class="mt-16 grid gap-5 lg:grid-cols-3">
@@ -244,6 +234,16 @@ button{cursor:pointer}:focus-visible{outline:1px solid var(--dot);outline-offset
 .mx{display:grid;border-top:1px solid var(--hair)}.mx>div{padding:28px 0}.mx ul{list-style:none;margin:20px 0 0;padding:0}.mx li{padding:9px 0;font-size:18px;letter-spacing:-.015em;line-height:1.4}.mx>div+div{border-top:1px solid var(--hair)}
 @media(min-width:768px){.mx{grid-template-columns:repeat(3,1fr)}.mx>div{padding:32px 32px 40px}.mx>div:first-child{padding-left:0}.mx>div+div{border-top:0;border-left:1px solid var(--hair)}}
 </style>
+<section class="sec" id="domain"><div class="mx-auto max-w-5xl px-6 py-28 md:py-36">
+<div class="rv idx mono"><b>05</b>Pharma and biotech domain</div>
+<h2 class="rv mt-6 max-w-3xl">Behind every row of data <em>there is a patient.</em></h2>
+<p class="rv mt-8 max-w-2xl text-[17px] text-soft sm:text-lg">Pharma and biotech is where I have worked so far. It taught me to learn where data comes from, and what it means, before I build on it. Scroll to follow a clinical trial from plan to archive.</p>
+<div class="trail" id="trail"><div class="hold"><nav class="life" aria-label="Stages of clinical trial data" id="life"><div class="ln" aria-hidden="true"><i></i></div></nav><div id="stage"></div></div></div>
+<div class="terms"><div class="row rv"><div class="mono text-soft pt-1">Source systems</div><p class="text-lg tracking-tight">I have brought data from clinical trial management (CTMS), quality management (QMS) and document systems into new platforms</p></div>
+<div class="row rv"><div class="mono text-soft pt-1">Standards and care</div><p class="text-lg tracking-tight">CDISC SDTM and ADaM, data lineage, audit trails, governed access, human review of AI output</p></div>
+<div class="row rv !pb-0"><div class="mono text-soft pt-1">Beyond pharma</div><p class="text-lg tracking-tight">I am open to other fields. Learning the domain first, tracing the data and keeping people in control matter wherever a wrong answer has consequences.</p></div></div>
+</div></section>
+
 <section class="sec" id="stack"><div class="mx-auto max-w-5xl px-6 py-28 md:py-36">
 <div class="rv idx mono"><b>06</b>Capabilities and stack</div>
 <h2 class="rv mt-6 mb-16 max-w-3xl">Broad enough to <em>own the whole build.</em></h2>
@@ -432,7 +432,7 @@ const light=(s,hit)=>s.split(/([A-Za-z0-9]+)/).map(w=>hit.includes(stem(w.toLowe
 const IDEAS=['How do you work with clients?','What do you know about clinical trials?','What have you built with LLMs?','How do you test a RAG system?','How strong is your maths?','Can you fly a helicopter?'];let cur=0;
 function render(){
   const q=$('#q').value.trim(),o=$('#res');let h;
-  if(!q)h=`<div class="mono">Try asking</div>${IDEAS.map(t=>`<button data-q="${esc(t)}">${t}</button>`).join('')}<div class="mono">Go to</div>${[['work','Work'],['method','Method'],['domain','Clinical R&amp;D domain'],['experience','Experience'],['education','Education'],['stack','Stack'],['contact','Contact']].map(([a,b])=>`<button data-go="#${a}">${b}</button>`).join('')}<button data-go="resume">View resume</button>`;
+  if(!q)h=`<div class="mono">Try asking</div>${IDEAS.map(t=>`<button data-q="${esc(t)}">${t}</button>`).join('')}<div class="mono">Go to</div>${[['work','Work'],['method','Method'],['experience','Experience'],['education','Education'],['domain','Clinical R&amp;D domain'],['stack','Stack'],['contact','Contact']].map(([a,b])=>`<button data-go="#${a}">${b}</button>`).join('')}<button data-go="resume">View resume</button>`;
   else{const r=search(q);h=r.empty?'<p style="padding-top:16px">Keep typing. Name a project, a skill or a place I studied.</p>':r.none?`<blockquote>My record doesn’t answer that.</blockquote><p>Nothing here mentions ${r.miss.map(m=>'“'+esc(m)+'”').join(' or ')}. I would rather say so than guess.</p>`:
   `<blockquote>${light(r.top[0].d[2],r.hit)}</blockquote>${r.miss.length?`<p>Not in my record: ${r.miss.map(esc).join(', ')}.</p>`:''}<div class="mono">Sources</div>${r.top.map(x=>`<button data-go="${x.d[0]}"><span>${esc(x.d[1])}</span><span class="r">words ${x.k}, pattern ${x.v}, score ${x.s.toFixed(4)}</span></button>`).join('')}`}
   o.innerHTML=h;o.scrollTop=0;cur=0;mark()}
